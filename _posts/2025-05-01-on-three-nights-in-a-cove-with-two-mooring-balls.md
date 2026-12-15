@@ -10,11 +10,15 @@ permalink: /2025/05/01/on-three-nights-in-a-cove-with-two-mooring-balls/
 Bad weather building off Águilas sent us running for the nearest tiny,
 well-protected notch in the coast, which turned out to have exactly two
 mooring balls and, once we'd picked one up, absolutely nowhere else to
-be for three days. I do not mind being stuck somewhere. I have been
-stuck in worse places for considerably longer than three days. But I
-will note that a crew penned into a small cove with nothing to do
-develops its own kind of weather, and it is not always calmer than the
-kind outside.
+be for three days. The old toilet's manual pump chose that very mooring
+ball to give up entirely, which meant a bucket became part of the
+routine rather earlier than anyone would have liked. I do not mind
+being stuck somewhere. I have been stuck in worse places for
+considerably longer than three days, and I have endured worse
+belowdecks arrangements than a bucket. But I will note that a crew
+penned into a small cove with nothing to do, and no proper toilet to do
+it with, develops its own kind of weather, and it is not always calmer
+than the kind outside.
 
 The generator got its first proper workout on the second day, which I
 watched with some interest, having spent centuries relying on nothing
