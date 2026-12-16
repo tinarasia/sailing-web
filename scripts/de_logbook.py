@@ -44,6 +44,7 @@ LOCAL_NAMES = [
     ("Cuevas del Drach", "Coves del Drac"),
     ("Cuevas dels Hams", "Coves dels Hams"),
     ("Cala Grao", "Es Grau"),
+    ("Colonia de Sant Jordi", "Colònia de Sant Jordi"),
 ]
 # Official proper names and quoted brand uses stay as they are.
 KEEP = ["Club Marítimo de Mahón", "club marítimo de mahón"]
