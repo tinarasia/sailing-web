@@ -49,3 +49,9 @@ defaults:
     values:
       layout: post
       lang: de
+
+# Repo files that must not be published on the site
+exclude:
+  - scripts
+  - CLAUDE.md
+  - README.md
