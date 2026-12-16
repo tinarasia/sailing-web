@@ -23,7 +23,7 @@ Die beiden Kleinsten überholen mich derweil in der Disziplin
 Unfug mit Leichtigkeit, und das wurmt mehr als der Alarm. Ein
 anständiger Schiffskobold stiftet sanftes Chaos: ein verklemmtes
 Fall hier, ein verlegter Marlspieker da, nichts, womit ein Seemann nicht
-fertig würde. Eine Dreijährige und ein Einjähriger, einmal an Deck
+fertig würde. Ein Dreijähriger und ein Einjähriger, einmal an Deck
 losgelassen, richten vor dem Frühstück mehr Unordnung an, als ich in
 mehreren Jahrhunderten hingebungsvoller Arbeit geschafft habe. Ich hab
 mir Notizen gemacht.
