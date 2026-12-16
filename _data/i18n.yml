@@ -1,0 +1,39 @@
+en:
+  site_title: "The voyages of S/V Tinarasia"
+  site_description: "These are the voyages of the sailboat Tinarasia"
+  tagline: "in no hurry to be anywhere. ever."
+  voyages: "Voyages"
+  all_voyages: "All voyages"
+  the_boat: "The Boat"
+  the_crew: "The Crew"
+  track_us: "Track Us"
+  rss: "RSS"
+  your_host: "Your Host:"
+  view_as_list: "View as a list"
+  read_full_posts: "Read the full posts"
+  only_english: ""
+  not_translated: "Not available in English"
+  months: [January, February, March, April, May, June, July, August, September, October, November, December]
+  weekdays: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]
+  categories: {}
+de:
+  site_title: "Die Reisen der S/V Tinarasia"
+  site_description: "Dies sind die Reisen des Segelboots Tinarasia"
+  tagline: "es eilt uns nirgendwo. niemals."
+  voyages: "Reisen"
+  all_voyages: "Alle Reisen"
+  the_boat: "Das Boot"
+  the_crew: "Die Crew"
+  track_us: "Wo wir sind"
+  rss: "RSS"
+  your_host: "Euer Gastgeber:"
+  view_as_list: "Als Liste ansehen"
+  read_full_posts: "Die vollständigen Beiträge lesen"
+  only_english: "(EN)"
+  not_translated: "Noch nicht auf Deutsch"
+  months: [Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember]
+  weekdays: [Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag]
+  categories:
+    "Spring 2025": "Frühjahr 2025"
+    "Spring 2026": "Frühjahr 2026"
+    "The Skipper's Notes": "Die Notizen des Skippers"

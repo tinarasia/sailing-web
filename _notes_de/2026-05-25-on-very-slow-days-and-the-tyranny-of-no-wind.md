@@ -1,9 +1,9 @@
 ---
-# Deutsche Neufassung (frei geschrieben, nicht übersetzt), unveröffentlicht. Original: _posts/2026-05-25-on-very-slow-days-and-the-tyranny-of-no-wind.md
 title: "Über sehr lange Tage und die Tyrannei der Flaute"
 date: 2026-05-25 06:00:00 +0000
-categories: ["Spring 2026", "The Skipper's Notes"]
 location: "Porto Cristo"
+en_slug: on-very-slow-days-and-the-tyranny-of-no-wind
+permalink: /de/2026/05/25/on-very-slow-days-and-the-tyranny-of-no-wind/
 ---
 
 Zwanzig Stunden von Mahón nach Porto Cristo, und fast die ganze Zeit

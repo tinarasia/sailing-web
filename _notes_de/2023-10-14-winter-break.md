@@ -1,9 +1,9 @@
 ---
-# Deutsche Neufassung (frei geschrieben, nicht übersetzt), unveröffentlicht. Original: _posts/2023-10-14-winter-break.md
 title: "Über das Invernaje und den, der dableibt"
 date: 2023-10-14 16:00:00 +0200
-categories: ["The Skipper's Notes"]
 location: "Puerto de Almerimar, Spain"
+en_slug: winter-break
+permalink: /de/2023/10/14/winter-break/
 ---
 
 Die Spanier haben ein schönes Wort dafür: *invernaje*. Alles

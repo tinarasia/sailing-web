@@ -1,9 +1,9 @@
 ---
-# Deutsche Neufassung (frei geschrieben, nicht übersetzt), unveröffentlicht. Original: _posts/2025-05-27-on-small-feet-and-a-companionway-conquered.md
 title: "Über kleine Füße und einen bezwungenen Niedergang"
 date: 2025-05-27 13:00:00 +0200
-categories: ["Spring 2025", "The Skipper's Notes"]
 location: "Cala Ratjada"
+en_slug: on-small-feet-and-a-companionway-conquered
+permalink: /de/2025/05/27/on-small-feet-and-a-companionway-conquered/
 ---
 
 Ich hab auf vielen Booten viel danebengehen sehen und halte mich für

@@ -1,9 +1,9 @@
 ---
-# Deutsche Neufassung (frei geschrieben, nicht übersetzt), unveröffentlicht. Original: _posts/2025-05-01-on-three-nights-in-a-cove-with-two-mooring-balls.md
 title: "Über drei Nächte in einer Bucht mit zwei Mooringbojen"
 date: 2025-05-01 18:00:00 +0200
-categories: ["Spring 2025", "The Skipper's Notes"]
 location: "Cala Cerrada"
+en_slug: on-three-nights-in-a-cove-with-two-mooring-balls
+permalink: /de/2025/05/01/on-three-nights-in-a-cove-with-two-mooring-balls/
 ---
 
 Schlechtes Wetter baute sich vor Águilas auf und schickte uns in die

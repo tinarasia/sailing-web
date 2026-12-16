@@ -1,9 +1,9 @@
 ---
-# Deutsche Neufassung (frei geschrieben, nicht übersetzt), unveröffentlicht. Original: _posts/2025-05-14-on-moonlight-and-a-stolen-outboard.md
 title: "Über Mondlicht und einen gestohlenen Außenborder zwei Boote weiter"
 date: 2025-05-14 08:00:00 +0200
-categories: ["Spring 2025", "The Skipper's Notes"]
 location: "Cala Talamanca"
+en_slug: on-moonlight-and-a-stolen-outboard
+permalink: /de/2025/05/14/on-moonlight-and-a-stolen-outboard/
 ---
 
 Wir liefen in der Nacht in S'Espalmador ein und warfen im Mondlicht

@@ -1,6 +1,8 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign t = site.data.i18n[lang] -%}
 <div class="hero">
     <div class="hero-emblem" aria-hidden="true"></div>
-    <h2 class="hero-title">{{ site.title | replace: 'S/V Tinarasia', '<span class="nobr">S/V Tinarasia</span>' }}</h2>
+    <h2 class="hero-title">{{ t.site_title | replace: 'S/V Tinarasia', '<span class="nobr">S/V Tinarasia</span>' }}</h2>
     <hr class="hero-rule">
-    <p class="hero-tagline">in no hurry to be anywhere. ever.</p>
+    <p class="hero-tagline">{{ t.tagline }}</p>
 </div>

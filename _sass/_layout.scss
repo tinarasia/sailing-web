@@ -375,3 +375,44 @@ section[role="main"] {
         width: $layout-width;
     }
 }
+
+.lang-switch {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    font-family: $caption-font-family;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+
+    a,
+    .is-current,
+    .is-disabled {
+        display: inline-block;
+        padding: 12px 6px;
+        border-top: 2px solid transparent;
+    }
+
+    a:hover {
+        color: $gold-light;
+        border-top-color: $gold;
+    }
+
+    .is-current {
+        color: $gold-light;
+        border-top-color: $gold;
+    }
+
+    .is-disabled {
+        color: rgba($parchment, 0.35);
+        cursor: default;
+    }
+
+    .lang-switch-sep {
+        color: rgba($parchment, 0.4);
+    }
+}
+
+.lang-tag {
+    opacity: 0.6;
+    font-size: 0.85em;
+}

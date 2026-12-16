@@ -1,0 +1,8 @@
+{%- assign nl_t = site.data.i18n[include.lang] -%}
+{%- assign nl_url = include.url -%}
+{%- assign nl_suffix = "" -%}
+{%- if include.lang == 'de' -%}
+  {%- assign nl_de = site.data.translated_pages[include.url] -%}
+  {%- if nl_de -%}{%- assign nl_url = nl_de -%}{%- else -%}{%- assign nl_suffix = nl_t.only_english -%}{%- endif -%}
+{%- endif -%}
+<a href="{{ site.baseurl }}{{ nl_url }}"{% if include.active %} class="is-active"{% endif %}{% if nl_suffix != "" %} hreflang="en" lang="en"{% endif %}>{{ include.label }}{% if nl_suffix != "" %} <span class="lang-tag">{{ nl_suffix }}</span>{% endif %}</a>

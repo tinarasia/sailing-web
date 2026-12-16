@@ -1,9 +1,9 @@
 ---
-# Deutsche Neufassung (frei geschrieben, nicht übersetzt), unveröffentlicht. Original: _posts/2025-05-06-on-a-long-carried-package-and-a-long-suffering-toilet.md
 title: "Über ein Paket mit weiter Reise und eine Toilette mit Geduld"
 date: 2025-05-06 12:00:00 +0200
-categories: ["Spring 2025", "The Skipper's Notes"]
 location: "Santa Pola"
+en_slug: on-a-long-carried-package-and-a-long-suffering-toilet
+permalink: /de/2025/05/06/on-a-long-carried-package-and-a-long-suffering-toilet/
 ---
 
 Seit Almerímar liegt da ein Paket für Siggi und Kati im Schapp und

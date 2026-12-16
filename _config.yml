@@ -36,3 +36,16 @@ paginate: 5
 # Sass
 sass:
     style: :compressed
+
+# German content (collection keeps it out of site.posts and the English feed)
+collections:
+  notes_de:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+      type: notes_de
+    values:
+      layout: post
+      lang: de

@@ -3,8 +3,9 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
-  <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
+  {% assign lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[lang] %}
+  <title>{% if page.title %}{{ page.title }}{% else %}{{ t.site_title }}{% endif %}</title>
+  <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ t.site_description }}{% endif %}">
   {% if site.picturefill %}
       <script>
         // Picture element HTML5 shiv
@@ -28,5 +29,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Libre+Baskerville:700|Cormorant+Garamond:500,600|EB+Garamond:400,400i" type="text/css">
   <link rel="stylesheet" href="{{ "/css/screen.css" | prepend: site.baseurl }}">
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+  {% if alt_url %}<link rel="alternate" hreflang="{{ page.lang | default: 'en' }}" href="{{ page.url | prepend: site.baseurl | prepend: site.url }}">
+  <link rel="alternate" hreflang="{{ alt_lang }}" href="{{ alt_url | prepend: site.baseurl | prepend: site.url }}">{% endif %}
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}">
 </head>

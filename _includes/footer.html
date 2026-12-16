@@ -1,10 +1,12 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign t = site.data.i18n[lang] -%}
 <footer id="footer">
     <ul class="footer-nav">
-        <li><a href="{{ site.baseurl }}/boat/">The Boat</a></li>
-        <li><a href="{{ site.baseurl }}/crew/">The Crew</a></li>
-        <li><a href="{{ site.baseurl }}/where/">Track Us</a></li>
-        <li><a href="{{ site.baseurl }}/feed.xml">RSS</a></li>
+        <li>{% include nav-link.html lang=lang url="/boat/" label=t.the_boat %}</li>
+        <li>{% include nav-link.html lang=lang url="/crew/" label=t.the_crew %}</li>
+        <li>{% include nav-link.html lang=lang url="/where/" label=t.track_us %}</li>
+        <li><a href="{{ site.baseurl }}/feed.xml">{{ t.rss }}</a></li>
     </ul>
-    <p>Your Host: <strong><a href="{{ site.author_link }}">{{ site.author }}</a></strong></p>
+    <p>{{ t.your_host }} <strong><a href="{{ site.author_link }}">{{ site.author }}</a></strong></p>
     <p class="legal">{{ site.author_description }}</p>
 </footer>

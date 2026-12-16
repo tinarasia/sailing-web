@@ -1,9 +1,9 @@
 ---
-# Deutsche Neufassung (frei geschrieben, nicht übersetzt), unveröffentlicht. Original: _posts/2025-06-09-a-first-seasons-accounting.md
 title: "Die Abrechnung einer ersten Saison"
 date: 2025-06-09 20:30:00 +0200
-categories: ["Spring 2025", "The Skipper's Notes"]
 location: "Sant Carles Marina"
+en_slug: a-first-seasons-accounting
+permalink: /de/2025/06/09/a-first-seasons-accounting/
 ---
 
 Vor sieben Wochen hat diese Crew in Almerímar die Leinen losgeworfen,

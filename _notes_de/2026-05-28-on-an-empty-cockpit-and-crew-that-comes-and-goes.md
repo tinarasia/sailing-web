@@ -1,9 +1,9 @@
 ---
-# Deutsche Neufassung (frei geschrieben, nicht übersetzt), unveröffentlicht. Original: _posts/2026-05-28-on-an-empty-cockpit-and-crew-that-comes-and-goes.md
 title: "Über ein leeres Cockpit und Leute, die kommen und gehen"
 date: 2026-05-28 11:00:00 +0000
-categories: ["Spring 2026", "The Skipper's Notes"]
 location: "Portocolom"
+en_slug: on-an-empty-cockpit-and-crew-that-comes-and-goes
+permalink: /de/2026/05/28/on-an-empty-cockpit-and-crew-that-comes-and-goes/
 ---
 
 Heute früh sind Anna, Jo, Eli und Björn zum Flughafen abgezogen. Das Boot

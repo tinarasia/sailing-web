@@ -1,17 +1,23 @@
 ---
 layout: default
 ---
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign t = site.data.i18n[lang] -%}
 <h2 class="category-title">{{ page.title }}</h2>
 
 <p class="category-overview-back">
-    <a href="{{ site.baseurl }}{{ page.url | remove_first: 'list/' }}">&larr; Read the full posts</a>
+    <a href="{{ site.baseurl }}{{ page.url | remove_first: 'list/' | remove_first: 'liste/' }}">&larr; {{ t.read_full_posts }}</a>
 </p>
 
 <ul class="category-overview-list">
-    {% assign posts = site.categories[page.category_filter] | reverse %}
+    {% if lang == 'de' %}
+        {% assign posts = site.notes_de | sort: 'date' %}
+    {% else %}
+        {% assign posts = site.categories[page.category_filter] | reverse %}
+    {% endif %}
     {% for post in posts %}
         <li>
-            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+            <time datetime="{{ post.date | date_to_xmlschema }}">{% include date-fmt.html date=post.date style="short" lang=lang %}</time>
             <a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
         </li>
     {% endfor %}

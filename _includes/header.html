@@ -1,29 +1,42 @@
-<header class="site-header {% if page.url == '/' %}site-header--minimal{% endif %}" role="banner">
-    <a href="{{ site.baseurl }}/" class="site-header-wordmark" title="{{ site.title }}">
-        <h1>{{ site.title | replace: 'S/V Tinarasia', '<span class="nobr">S/V Tinarasia</span>' }}</h1>
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign home_url = '/' -%}
+{%- if lang == 'de' -%}{%- assign home_url = '/de/' -%}{%- endif -%}
+<header class="site-header {% if page.url == home_url %}site-header--minimal{% endif %}" role="banner">
+    <a href="{{ site.baseurl }}{{ home_url }}" class="site-header-wordmark" title="{{ t.site_title }}">
+        <h1>{{ t.site_title | replace: 'S/V Tinarasia', '<span class="nobr">S/V Tinarasia</span>' }}</h1>
     </a>
 
     <nav>
         <ul class="site-nav">
             <li class="site-nav-dropdown">
                 <details>
-                    <summary {% if page.layout == 'category' or page.url == '/' %}class="is-active"{% endif %}>&#x2693; Voyages</summary>
+                    <summary {% if page.layout == 'category' or page.url == home_url %}class="is-active"{% endif %}>&#x2693; {{ t.voyages }}</summary>
                     <ul class="site-nav-dropdown-menu">
-                        <li><a href="{{ site.baseurl }}/" {% if page.url == '/' %}class="is-active"{% endif %}>All voyages</a></li>
+                        <li><a href="{{ site.baseurl }}{{ home_url }}" {% if page.url == home_url %}class="is-active"{% endif %}>{{ t.all_voyages }}</a></li>
                         {% assign category_names_str = "" %}
                         {% for category in site.categories %}
                             {% assign category_names_str = category_names_str | append: category[0] | append: "||" %}
                         {% endfor %}
                         {% assign category_names = category_names_str | split: "||" | sort | reverse %}
                         {% for name in category_names %}
-                            <li><a href="{{ site.baseurl }}/voyages/{{ name | slugify }}/" {% if page.category_filter == name %}class="is-active"{% endif %}>{{ name }}</a></li>
+                            {% assign cat_label = t.categories[name] | default: name %}
+                            {% capture cat_en_url %}/voyages/{{ name | slugify }}/{% endcapture %}
+                            {% assign cat_active = false %}
+                            {% if page.category_filter == name %}{% assign cat_active = true %}{% endif %}
+                            <li>{% include nav-link.html lang=lang url=cat_en_url label=cat_label active=cat_active %}</li>
                         {% endfor %}
                     </ul>
                 </details>
             </li>
-            <li><a href="{{ site.baseurl }}/boat/" {% if page.url == '/boat/' %}class="is-active"{% endif %}>&#x26F5; The Boat</a></li>
-            <li><a href="{{ site.baseurl }}/crew/" {% if page.url == '/crew/' %}class="is-active"{% endif %}>&#x2388; The Crew</a></li>
-            <li><a href="{{ site.baseurl }}/where/" {% if page.url == '/where/' %}class="is-active"{% endif %}>&#x1F50D; Track Us</a></li>
+            <li>{% capture nav_label %}&#x26F5; {{ t.the_boat }}{% endcapture %}{% include nav-link.html lang=lang url="/boat/" label=nav_label %}</li>
+            <li>{% capture nav_label %}&#x2388; {{ t.the_crew }}{% endcapture %}{% include nav-link.html lang=lang url="/crew/" label=nav_label %}</li>
+            <li>{% capture nav_label %}&#x1F50D; {{ t.track_us }}{% endcapture %}{% include nav-link.html lang=lang url="/where/" label=nav_label %}</li>
+            <li class="lang-switch" aria-label="Language">
+                {%- if lang == 'en' -%}<span class="is-current" lang="en">EN</span>{%- else -%}<a href="{{ site.baseurl }}{{ alt_url | default: '/' }}" hreflang="en" lang="en">EN</a>{%- endif -%}
+                <span class="lang-switch-sep" aria-hidden="true">|</span>
+                {%- if lang == 'de' -%}<span class="is-current" lang="de">DE</span>{%- elsif alt_url -%}<a href="{{ site.baseurl }}{{ alt_url }}" hreflang="de" lang="de">DE</a>{%- else -%}<span class="is-disabled" lang="de" title="Noch nicht auf Deutsch">DE</span>{%- endif -%}
+            </li>
         </ul>
     </nav>
 </header>

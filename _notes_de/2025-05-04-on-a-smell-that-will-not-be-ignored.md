@@ -1,9 +1,9 @@
 ---
-# Deutsche Neufassung (frei geschrieben, nicht übersetzt), unveröffentlicht. Original: _posts/2025-05-04-on-a-smell-that-will-not-be-ignored.md
 title: "Über einen Geruch, der sich nicht ignorieren lässt"
 date: 2025-05-04 20:00:00 +0200
-categories: ["Spring 2025", "The Skipper's Notes"]
 location: "Cartagena"
+en_slug: on-a-smell-that-will-not-be-ignored
+permalink: /de/2025/05/04/on-a-smell-that-will-not-be-ignored/
 ---
 
 Es gibt eine ganz besondere Schmach, die nur einem Kobold vorbehalten

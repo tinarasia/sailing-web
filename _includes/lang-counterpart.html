@@ -1,0 +1,19 @@
+{%- comment -%} Sets alt_url / alt_lang: the same page in the other language, if one exists. {%- endcomment -%}
+{%- assign alt_url = nil -%}
+{%- if page.lang == 'de' -%}
+  {%- assign alt_lang = 'en' -%}
+  {%- if page.en_slug -%}
+    {%- assign alt_post = site.posts | where: "slug", page.en_slug | first -%}
+    {%- if alt_post -%}{%- assign alt_url = alt_post.url -%}{%- endif -%}
+  {%- elsif page.en_url -%}
+    {%- assign alt_url = page.en_url -%}
+  {%- endif -%}
+{%- else -%}
+  {%- assign alt_lang = 'de' -%}
+  {%- assign alt_doc = site.notes_de | where: "en_slug", page.slug | first -%}
+  {%- if page.slug and alt_doc -%}
+    {%- assign alt_url = alt_doc.url -%}
+  {%- else -%}
+    {%- assign alt_url = site.data.translated_pages[page.url] -%}
+  {%- endif -%}
+{%- endif -%}

@@ -1,9 +1,9 @@
 ---
-# Deutsche Neufassung (frei geschrieben, nicht übersetzt), unveröffentlicht. Original: _posts/2026-05-06-in-which-the-tin-helmsman-resigns.md
 title: "In dem der Blechrudergänger kündigt, kurz, mitten in der Kurve"
 date: 2026-05-06 20:00:00 +0000
-categories: ["Spring 2026", "The Skipper's Notes"]
 location: "Port de Pollença"
+en_slug: in-which-the-tin-helmsman-resigns
+permalink: /de/2026/05/06/in-which-the-tin-helmsman-resigns/
 ---
 
 Wir rundeten Cap Formentor unter Motor, Wind und Strömung beide mit

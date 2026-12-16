@@ -1,0 +1,5 @@
+# English URL -> German URL, for every page that has a German counterpart.
+# Pages not listed here fall back to the English page (marked "(EN)") on German pages.
+"/": "/de/"
+"/voyages/the-skipper-s-notes/": "/de/reisen/notizen-des-skippers/"
+"/voyages/the-skipper-s-notes/list/": "/de/reisen/notizen-des-skippers/liste/"

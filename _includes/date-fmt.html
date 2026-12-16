@@ -1,0 +1,10 @@
+{%- assign d_lang = include.lang | default: 'en' -%}
+{%- if d_lang == 'de' -%}
+{%- assign d_t = site.data.i18n.de -%}
+{%- assign d_m = include.date | date: "%-m" | minus: 1 -%}
+{%- assign d_w = include.date | date: "%u" | minus: 1 -%}
+{%- if include.style == 'full' -%}{{ d_t.weekdays[d_w] }}, {% endif -%}
+{{ include.date | date: "%-d" }}. {{ d_t.months[d_m] }} {{ include.date | date: "%Y" }}
+{%- else -%}
+{%- if include.style == 'full' -%}{{ include.date | date: "%A, %B %-d, %Y" }}{%- else -%}{{ include.date | date: "%B %-d, %Y" }}{%- endif -%}
+{%- endif -%}

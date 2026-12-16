@@ -3,7 +3,7 @@
         <a href="{{ include.post.url | prepend: site.baseurl }}">
             <h1 class="post-title">{{ include.post.title }}</h1>
         </a>
-        <time datetime="{{ include.post.date | date_to_xmlschema }}" class="post-date-top">{{ include.post.date | date: "%A, %B %-d, %Y" }}</time>
+        <time datetime="{{ include.post.date | date_to_xmlschema }}" class="post-date-top">{% include date-fmt.html date=include.post.date style="full" lang=include.post.lang %}</time>
         {% if include.post.location %}<a href="https://www.google.com/maps/search/{{ include.post.location }}" target="_blank"
         class="post-date-bottom">{{ include.post.location }}</a>{% endif %}
     </header>

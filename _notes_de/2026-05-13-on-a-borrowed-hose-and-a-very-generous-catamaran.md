@@ -1,9 +1,9 @@
 ---
-# Deutsche Neufassung (frei geschrieben, nicht übersetzt), unveröffentlicht. Original: _posts/2026-05-13-on-a-borrowed-hose-and-a-very-generous-catamaran.md
 title: "Über einen geliehenen Schlauch und einen sehr großzügigen Katamaran"
 date: 2026-05-13 17:00:00 +0000
-categories: ["Spring 2026", "The Skipper's Notes"]
 location: "Alcúdia"
+en_slug: on-a-borrowed-hose-and-a-very-generous-catamaran
+permalink: /de/2026/05/13/on-a-borrowed-hose-and-a-very-generous-catamaran/
 ---
 
 Das Süßwasser wurde in Alcúdia knapp, wie es auf einem Boot mit zwei

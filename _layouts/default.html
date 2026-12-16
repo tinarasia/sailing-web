@@ -1,9 +1,9 @@
-<!DOCTYPE html>
-<html>
+{% include lang-counterpart.html %}<!DOCTYPE html>
+<html lang="{{ page.lang | default: 'en' }}">
     {% include head.html %}
     <body class="{% unless site.typekit_kit_id %}wf-inactive{% endunless %}">
         {% include header.html %}
-        {% if page.url == '/' %}
+        {% if page.url == '/' or page.url == '/de/' %}
             {% include hero.html %}
         {% endif %}
         <section role="main">
