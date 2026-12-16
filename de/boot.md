@@ -5,7 +5,7 @@ lang: de
 en_url: /boat/
 ---
 
-S/V („[Sailing Vessel](/vessel_vs_yacht/)", englisch) Tinarasia ist eine
+S/V („[Sailing Vessel](/de/vessel-vs-yacht/)") Tinarasia ist eine
 „Légende 36" von 1989: eine Slup mit Aluminiumrumpf und Glasfaserdeck, gebaut
 von der Werft Alu Plaisance in Aubagne, Frankreich, nach Plänen von Philippe
 Subrero.
