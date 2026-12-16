@@ -42,6 +42,7 @@ LABELS = {
 LOCAL_NAMES = [
     ("Mahón", "Maó"),
     ("Cuevas del Drach", "Coves del Drac"),
+    ("Cuevas dels Hams", "Coves dels Hams"),
     ("Cala Grao", "Es Grau"),
 ]
 # Official proper names and quoted brand uses stay as they are.
