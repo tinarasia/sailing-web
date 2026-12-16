@@ -7,7 +7,7 @@ en_slug: on-a-helmsmans-first-resignation
 permalink: /de/2025/04/23/on-a-helmsmans-first-resignation/
 ---
 
-Der Autopilot hat schon Stunden nach dem Ablegen aus Almerímar
+Der Autopilot hat schon Stunden nach dem Ablegen aus Almerimar
 hingeschmissen, und damit ging die ganze Nachtetappe nach Los Escullos
 von Hand, im Dunkeln, mit einer Crew, die sich für den Abend etwas
 anderes erhofft hatte. Ein Wort für so ein Benehmen hatte ich damals

@@ -7,7 +7,7 @@ en_slug: on-a-long-carried-package-and-a-long-suffering-toilet
 permalink: /de/2025/05/06/on-a-long-carried-package-and-a-long-suffering-toilet/
 ---
 
-Seit Almerímar liegt da ein Paket für Siggi und Kati im Schapp und
+Seit Almerimar liegt da ein Paket für Siggi und Kati im Schapp und
 rutscht bei jeder Krängung ein Stück weiter. Ich hab mich irgendwann
 dabei erwischt, wie ich danach sah. Wer fremde Fracht so lange an Bord
 hat, fühlt sich zuständig, und das ist bei unsereinem nicht anders als
@@ -23,7 +23,7 @@ Mooringboje in der Cala Cerrada. Seither macht ein Eimer die Arbeit,
 bei den Erwachsenen jedenfalls. Die Jungs sind noch zu klein, die
 Frage stellt sich nicht. Dabei lag der Ersatz längst bereit: eine fast
 neue Jabsco, Geschenk von Karin und Daniel von der Gaviota aus Berlin,
-seit Almerímar im Karton auf dem Heckkorb, wo sie in der Sonne langsam
+seit Almerimar im Karton auf dem Heckkorb, wo sie in der Sonne langsam
 zu Brei zerfiel. In Cartagena war sie schnell eingebaut. Am Schlauch
 scheiterte es. Achtunddreißig Millimeter, möglichst geruchsdicht, und
 als jemand bei Astilleros Cartagena danach fragen wollte, war dort

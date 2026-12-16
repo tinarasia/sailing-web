@@ -36,6 +36,31 @@ LABELS = {
     "Time/distance more than 12 nm offshore": "Zeit/Strecke mehr als 12 sm vor der Küste",
 }
 
+# Place names are written the way they are written locally (Catalan in the
+# Balearics and Catalonia, Valencian in the Comunitat Valenciana).
+LOCAL_NAMES = [
+    ("Palma de Mallorca", "Palma"),
+    ("Ibiza", "Eivissa"),
+    ("Mahón", "Maó"),
+    ("Cuevas del Drach", "Coves del Drac"),
+]
+# Official proper names and quoted brand uses stay as they are.
+KEEP = ["Club Marítimo de Mahón", "„Ibiza“"]
+
+
+def local_names(text):
+    protected = {}
+    for i, k in enumerate(KEEP):
+        key = f"\x00{i}\x00"
+        protected[key] = k
+        text = text.replace(k, key)
+    for en, loc in LOCAL_NAMES:
+        text = text.replace(en, loc).replace(en.lower(), loc.lower())
+    for key, k in protected.items():
+        text = text.replace(key, k)
+    return text
+
+
 NUM = re.compile(r"\d+(?:[.,]\d+)?")
 
 
@@ -88,7 +113,9 @@ def make_post(en_name, narrative, alts, title=None):
 
     blocks = [b.strip() for b in body.strip("\n").split("\n\n")]
     assert blocks[0] == "**Logbook**", en_name
-    logbook = [render_line(l) for l in blocks[1].split("\n")]
+    logbook = [local_names(render_line(l)) for l in blocks[1].split("\n")]
+    narrative = local_names(narrative)
+    alts = [local_names(a) for a in alts]
 
     images = [b for b in blocks[3:] if b.startswith("![")]
     assert len(images) == len(alts), f"{en_name}: {len(images)} images, {len(alts)} alts"
@@ -96,19 +123,19 @@ def make_post(en_name, narrative, alts, title=None):
     for img, alt in zip(images, alts):
         m = re.fullmatch(r"!\[[^\]]*\](\(.*)", img, re.S)
         rest = m.group(1)
-        path = re.match(r"\((/img/[^)\s]+)\)", rest).group(1)
+        path = re.match(r"\((/img/[^)]+)\)", rest).group(1)
         if not os.path.exists(os.path.join(ROOT, path.lstrip("/"))):
-            # English posts reference some maps under the renamed place name
-            fixed = path.replace("andratx", "andraitx")
+            # English posts reference some maps under another spelling
+            fixed = path.replace("andratx", "andraitx").replace("porto cristo", "portocristo")
             assert os.path.exists(os.path.join(ROOT, fixed.lstrip("/"))), path
             rest = rest.replace(path, fixed)
         new_images.append(f"![{alt}]{rest}")
 
     out = ["---",
-           f"title: {title if title else get('title')}",
+           f"title: {local_names(title if title else get('title'))}",
            f"date: {get('date')}",
            f"categories: {get('categories')}",
-           f"location: {get('location')}",
+           f"location: {local_names(get('location'))}",
            f"en_slug: {slug}",
            f"en_hash: {hashlib.sha256(en.encode()).hexdigest()[:12]}",
            f"permalink: /de{get('permalink')}",

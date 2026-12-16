@@ -7,7 +7,7 @@ en_slug: a-first-seasons-accounting
 permalink: /de/2025/06/09/a-first-seasons-accounting/
 ---
 
-Vor sieben Wochen hat diese Crew in Almerímar die Leinen losgeworfen,
+Vor sieben Wochen hat diese Crew in Almerimar die Leinen losgeworfen,
 mit zwei kleinen Kindern an Bord, Jo zwei Jahre alt, Eli noch keins,
 und ohne Ahnung, was dieses Boot von ihnen verlangen würde. Heute Abend
 liegt es wieder im Heimatliegeplatz im Ebrodelta, und ich hatte die

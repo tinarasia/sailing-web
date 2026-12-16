@@ -21,7 +21,7 @@ einem Eimer weg wäre.
 
 Die Lösung ließ sich Zeit. Eine fast neue Jabsco, ein Geschenk von
 Karin und Daniel von der Gaviota aus Berlin, war per Auto nach Spanien
-gereist und hing seit Almerímar im Karton am Steuerbord-Heckkorb, neun
+gereist und hing seit Almerimar im Karton am Steuerbord-Heckkorb, neun
 Tage Sonne und Salzwasser, bis die Pappe an Kompost erinnerte, ehe
 jemand auf die Idee kam, das Ding unter Deck zu holen. Tobi hat sie
 endlich hier in Cartagena eingebaut, nur um festzustellen, dass der neue

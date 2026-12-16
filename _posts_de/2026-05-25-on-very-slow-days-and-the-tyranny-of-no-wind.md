@@ -7,7 +7,7 @@ en_slug: on-very-slow-days-and-the-tyranny-of-no-wind
 permalink: /de/2026/05/25/on-very-slow-days-and-the-tyranny-of-no-wind/
 ---
 
-Zwanzig Stunden von Mahón nach Porto Cristo, und fast die ganze Zeit
+Zwanzig Stunden von Maó nach Porto Cristo, und fast die ganze Zeit
 gab es nichts zu tun. Die Crew schlief reihum. Die Flüsterschraube
 drehte kaum. Und ich, das ist das Schlimmste, hatte auch nichts zu
 tun. Bei Sturm weiß unsereiner, wohin mit sich: Leinen, um die man sich
