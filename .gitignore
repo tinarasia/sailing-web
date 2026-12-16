@@ -4,3 +4,4 @@ img/tracks/.tile_cache
 .jekyll-cache
 .jekyll-metadata
 vendor
+__pycache__/
