@@ -7,7 +7,7 @@ en_url: /
 ---
 <p class="category-overview-back">Bisher gibt es auf Deutsch nur die Notizen des Skippers. Der Rest der Seite ist vorerst englisch und mit (EN) gekennzeichnet.</p>
 
-{% assign posts = site.notes_de | sort: 'date' | reverse %}
+{% assign posts = site.posts_de | sort: 'date' | reverse %}
 {% for post in posts limit: 5 %}
   {% include post.html post=post content=post.content %}
 {% endfor %}
