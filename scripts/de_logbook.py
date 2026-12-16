@@ -37,15 +37,15 @@ LABELS = {
 }
 
 # Place names are written the way they are written locally (Catalan in the
-# Balearics and Catalonia, Valencian in the Comunitat Valenciana).
+# Balearics and Catalonia, Valencian in the Comunitat Valenciana). Ibiza and
+# Palma de Mallorca deliberately stay as they are.
 LOCAL_NAMES = [
-    ("Palma de Mallorca", "Palma"),
-    ("Ibiza", "Eivissa"),
     ("Mahón", "Maó"),
     ("Cuevas del Drach", "Coves del Drac"),
+    ("Cala Grao", "Es Grau"),
 ]
 # Official proper names and quoted brand uses stay as they are.
-KEEP = ["Club Marítimo de Mahón", "„Ibiza“"]
+KEEP = ["Club Marítimo de Mahón", "club marítimo de mahón"]
 
 
 def local_names(text):

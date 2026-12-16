@@ -21,7 +21,7 @@ matter.
 The fix, when it finally arrived, took its time getting here. A
 nearly-new Jabsco toilet, a gift from Karin and Daniel of S/V Gaviota
 back in Berlin, had been riding down to Spain in the car and sitting in
-a cardboard box lashed to the starboard pushpit since Almerímar, nine
+a cardboard box lashed to the starboard pushpit since Almerimar, nine
 days of sun and salt spray turning the box into something approaching
 compost before anyone thought to bring it belowdecks. Tobi finally
 fitted it here in Cartagena, only to discover the new throne wanted a

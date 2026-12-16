@@ -55,7 +55,7 @@ Menorca followed the same pattern of short hops and long anchorages: Cala Pregon
 
 ![Looking up the mast at a full, colorful asymmetric spinnaker in orange, white, and blue, set against a clear blue sky](/img/photos/leg16-spinnaker.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
-Port de Fornells offered a tidy communal harbor, though the town itself felt built purely for tourists, a quick stop rather than a highlight. Mahón's natural harbor was the real draw: a first night at anchor in Cala Teulera, the only genuinely free spot in a harbor otherwise packed with boats, followed by a move into the port itself for a guest berth at the Club Marítimo de Mahón.
+Port de Fornells offered a tidy communal harbor, though the town itself felt built purely for tourists, a quick stop rather than a highlight. Maó's natural harbor was the real draw: a first night at anchor in Cala Teulera, the only genuinely free spot in a harbor otherwise packed with boats, followed by a move into the port itself for a guest berth at the Club Marítimo de Mahón.
 
 ![View from the boat's stern rail across the water to a round stone watchtower on a green, rocky headland, with a German flag flying in the foreground](/img/photos/leg18-cala-teulera.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 

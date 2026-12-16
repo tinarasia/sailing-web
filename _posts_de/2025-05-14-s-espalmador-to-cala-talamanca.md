@@ -17,6 +17,6 @@ permalink: /de/2025/05/14/s-espalmador-to-cala-talamanca/
 - Durchschnittsgeschwindigkeit: 2,2 kn
 - Crew: Tobi, Anna, Jo, Eli
 
-Von S'Espalmador nach Cala Talamanca: ein bescheidener Halbtagestörn, 12 Seemeilen bei durchschnittlich 2,2 Knoten. Wind 5–8 kn aus O, in Böen bis 20 kn. Der Weg durch die Sandbänke zwischen Eivissa und Formentera erforderte einige Sorgfalt, und die Cala Talamanca selbst erwies sich als fürchterlich rollig. Auch Siggi und Kati hatten kein Glück: Ihnen wurde der Außenborder direkt vom Heckkorb gestohlen.
+Von S'Espalmador nach Cala Talamanca: ein bescheidener Halbtagestörn, 12 Seemeilen bei durchschnittlich 2,2 Knoten. Wind 5–8 kn aus O, in Böen bis 20 kn. Der Weg durch die Sandbänke zwischen Ibiza und Formentera erforderte einige Sorgfalt, und die Cala Talamanca selbst erwies sich als fürchterlich rollig. Auch Siggi und Kati hatten kein Glück: Ihnen wurde der Außenborder direkt vom Heckkorb gestohlen.
 
 ![Aquarellartige Karte der Route von S'Espalmador nach Cala Talamanca: eine marineblaue Spurlinie, ein goldener Kreis markiert den Start, ein dunkles Quadrat das Ziel](/img/tracks/trip13-s-espalmador-to-cala-talamanca.png){: width="256" style="display:block; margin-left:auto; margin-right:auto"}

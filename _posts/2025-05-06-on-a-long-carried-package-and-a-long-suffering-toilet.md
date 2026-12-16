@@ -8,7 +8,7 @@ permalink: /2025/05/06/on-a-long-carried-package-and-a-long-suffering-toilet/
 ---
 
 We have been hauling a package meant for Siggi and Kati since
-Almerímar, wedged in a locker and shifting a little every time the boat
+Almerimar, wedged in a locker and shifting a little every time the boat
 heeled, and I will confess I had started to take a certain proprietary
 interest in the thing. Cargo carried that long earns a spirit's
 attention. Sailors have always run errands for other sailors this way,
@@ -25,7 +25,7 @@ at least, the boys still being young enough that the question didn't
 arise for them. A nearly-new Jabsco toilet, a gift from Karin and
 Daniel of S/V Gaviota back in Berlin, had been waiting its turn in a
 cardboard box on the pushpit the whole time, slowly composting in the
-sun since Almerímar, and went in at Cartagena easily enough. The hose
+sun since Almerimar, and went in at Cartagena easily enough. The hose
 it needed did not. Thirty-eight millimeters, odor-proof if possible,
 and Astilleros Cartagena had already shut for the weekend by the time
 anyone got there to ask. We left anyway, bucket and all, to keep faith

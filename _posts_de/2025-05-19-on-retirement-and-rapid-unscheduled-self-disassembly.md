@@ -2,7 +2,7 @@
 title: "Über Ruhestand und spontane Selbstzerlegung"
 date: 2025-05-19 19:00:00 +0200
 categories: ["Spring 2025", "The Skipper's Notes"]
-location: "Palma"
+location: "Palma de Mallorca"
 en_slug: on-retirement-and-rapid-unscheduled-self-disassembly
 permalink: /de/2025/05/19/on-retirement-and-rapid-unscheduled-self-disassembly/
 ---

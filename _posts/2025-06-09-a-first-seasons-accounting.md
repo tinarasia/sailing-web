@@ -7,7 +7,7 @@ location: "Sant Carles Marina"
 permalink: /2025/06/09/a-first-seasons-accounting/
 ---
 
-Seven weeks ago this crew slipped their lines in Almerímar with two
+Seven weeks ago this crew slipped their lines in Almerimar with two
 small children aboard, Jo two years old and Eli not yet one, and no
 idea yet what this boat would ask of them. Tonight she is back in her home berth on the Ebro Delta,
 and I have had the whole final crossing to think about what I've

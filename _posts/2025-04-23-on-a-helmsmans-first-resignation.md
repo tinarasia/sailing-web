@@ -7,7 +7,7 @@ location: "Los Escullos"
 permalink: /2025/04/23/on-a-helmsmans-first-resignation/
 ---
 
-The autopilot quit within hours of leaving Almerímar, which meant a
+The autopilot quit within hours of leaving Almerimar, which meant a
 whole overnight leg to Los Escullos steered by hand, in the dark, by a
 crew who had rather hoped to be doing other things with their evening. I
 did not have a name for this sort of behavior yet. I have one now. At

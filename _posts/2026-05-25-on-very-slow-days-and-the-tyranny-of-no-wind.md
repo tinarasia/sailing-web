@@ -7,7 +7,7 @@ location: "Porto Cristo"
 permalink: /2026/05/25/on-very-slow-days-and-the-tyranny-of-no-wind/
 ---
 
-Twenty hours from Mahón to Porto Cristo, and for most of it there was
+Twenty hours from Maó to Porto Cristo, and for most of it there was
 nothing to do. Nothing for the crew, who mostly slept in shifts. Nothing
 for the whisper-screw, which barely turned over. Nothing, worst of all,
 for me. A proper gale gives a Klabautermann plenty to occupy himself
