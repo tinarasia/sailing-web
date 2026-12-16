@@ -5,3 +5,4 @@ img/tracks/.tile_cache
 .jekyll-metadata
 vendor
 __pycache__/
+_tts/out/
