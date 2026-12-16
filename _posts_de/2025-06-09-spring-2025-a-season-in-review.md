@@ -4,7 +4,7 @@ date: 2025-06-09 20:00:00 +0000
 categories: ["Spring 2025"]
 location: "Sant Carles Marina"
 en_slug: spring-2025-a-season-in-review
-en_hash: d95f209f5216
+en_hash: de9ce25d5685
 permalink: /de/2025/06/09/spring-2025-a-season-in-review/
 ---
 
@@ -32,7 +32,7 @@ In Porto Cristo gab es die Coves del Drac (ein unterirdisches Höhlensystem voll
 
 ## Die letzte Etappe, fast einhand, zurück aufs Festland
 
-Port de Pollença markierte auch einen Wendepunkt in der Crewliste: Anna, Jo und Eli flogen nach Hause, und riot kam an Bord, um mit Tobi die letzte Strecke zu segeln. Die beiden brachten das Boot an der Nordküste Mallorcas zurück: die Cala Castell für einen Ankerplatz über Nacht, dann Port de Sóller, der einzige wirklich geschützte Hafen an dieser ganzen Küste und der natürliche Absprungpunkt für die Überfahrt nach Hause. Diese Überfahrt, eine Nachtfahrt von rund vierzig Stunden und 117 Seemeilen, brachte stellenweise wirklich ordentliche Wellen, setzte das Boot aber sicher vor der Punta de la Banya vor Anker, und von dort heute Morgen in die Sant Carles Marina. Ein kurzer letzter Sprung heute Nachmittag brachte die Tinarasia die letzten anderthalb Seemeilen in ihren Winterliegeplatz.
+Port de Pollença markierte auch einen Wendepunkt in der Crewliste: Anna, Jo und Eli flogen nach Hause, und riot kam an Bord, um mit Tobi die letzte Strecke zu segeln. Die beiden brachten das Boot an der Nordküste Mallorcas zurück: die Cala Castell für einen Ankerplatz über Nacht, dann Port de Sóller, der einzige wirklich geschützte Hafen an dieser ganzen Küste und der natürliche Absprungpunkt für die Überfahrt nach Hause. Diese Überfahrt, eine Nachtfahrt von rund vierzig Stunden und 117 Seemeilen, brachte stellenweise wirklich ordentliche Wellen, setzte das Boot aber früh heute Morgen sicher vor der Punta de la Banya vor Anker. Ein kurzer letzter Sprung heute Nachmittag brachte die Tinarasia die letzten anderthalb Seemeilen in ihren Winterliegeplatz.
 
 ## Wie es weitergeht
 
