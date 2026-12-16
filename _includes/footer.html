@@ -7,6 +7,6 @@
         <li>{% include nav-link.html lang=lang url="/where/" label=t.track_us %}</li>
         <li><a href="{{ site.baseurl }}/feed.xml">{{ t.rss }}</a></li>
     </ul>
-    <p>{{ t.your_host }} <strong><a href="{{ site.author_link }}">{{ site.author }}</a></strong></p>
+    <p>{{ t.your_host }} <strong><a href="{% if lang == 'de' %}{{ site.baseurl }}/de/crew/the_skipper/{% else %}{{ site.author_link }}{% endif %}">{% if lang == 'de' %}Der Skipper{% else %}{{ site.author }}{% endif %}</a></strong></p>
     <p class="legal">{{ site.author_description }}</p>
 </footer>
