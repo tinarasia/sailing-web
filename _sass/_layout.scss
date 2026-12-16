@@ -159,10 +159,12 @@
 }
 
 .hero-emblem {
+    @include retina-background-image($img-sailplan);
+    display: block;
     width: 90px;
-    height: auto;
+    height: 125px;
     margin: 0 auto 10px;
-    filter: brightness(0) invert(1);
+    background-repeat: no-repeat;
     opacity: 0.92;
 }
 
