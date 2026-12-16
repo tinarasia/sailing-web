@@ -154,7 +154,9 @@ def check(names):
 
 if __name__ == "__main__":
     if len(sys.argv) >= 2 and sys.argv[1] == "check":
-        names = sys.argv[2:] or sorted(os.listdir(DE_DIR))
+        names = sys.argv[2:] or sorted(
+            n for n in os.listdir(DE_DIR)
+            if n.endswith(".md") and "\nen_hash:" in open(os.path.join(DE_DIR, n)).read())
         names = [n if n.endswith(".md") else n + ".md" for n in names]
         sys.exit(1 if check(names) else 0)
     print(__doc__)
