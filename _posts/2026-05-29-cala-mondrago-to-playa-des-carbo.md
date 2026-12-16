@@ -18,6 +18,6 @@ permalink: /2026/05/29/cala-mondrago-to-playa-des-carbo/
 - Miles under Sail: 20.0 nm
 - Crew: Tobi
 
-Departed Cala Mondragó for Platja des Carbó, a full day underway covering 25 nautical miles at 2.6 knots average. Wind 6–11 kn from the WSW, gusting to 22 kn. Platja des Carbó turned out to be a nice shallow anchorage south of Colonia de Sant Jordi.
+Departed Cala Mondragó for Platja des Carbó, a full day underway covering 25 nautical miles at 2.6 knots average. Wind 6–11 kn from the WSW, gusting to 22 kn. Platja des Carbó turned out to be a nice shallow anchorage south of Colònia de Sant Jordi.
 
 ![Watercolor-style map of the route from Cala Mondragó to Platja des Carbó: a navy track line with a gold circle marking the start and a dark square marking the end](/img/tracks/trip09-cala-mondrago-to-playa-des-carbo.png){: width="256" style="display:block; margin-left:auto; margin-right:auto"}

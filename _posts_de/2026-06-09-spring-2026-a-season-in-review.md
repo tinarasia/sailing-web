@@ -4,13 +4,13 @@ date: 2026-06-09 23:00:00 +0000
 categories: ["Spring 2026"]
 location: "Sant Carles de la Ràpita"
 en_slug: spring-2026-a-season-in-review
-en_hash: 49c9e5eaf09c
+en_hash: 7398095a4abf
 permalink: /de/2026/06/09/spring-2026-a-season-in-review/
 ---
 
 ![Aquarellartige Karte der gesamten Route im Frühjahr 2026: eine marineblaue Spurlinie führt vom spanischen Festland nach Mallorca, um Menorca herum, hinunter nach Ibiza und hinaus zu den Columbretes und zurück, ein goldener Kreis markiert den Start, ein dunkles Quadrat das Ziel](/img/tracks/overview-season-2026.png){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
-Die S/V Tinarasia kam letzten Sommer in der Sant Carles Marina aus dem Wasser, mit einer langen Refit-Liste, und ging in diesem Frühjahr als ein wirklich anderes Boot wieder hinein. Sieben Wochen und 655,6 Seemeilen später liegt sie am Club Nàutic de la Ràpita, weniger als eine Meile von dort entfernt, wo die Saison begann. Dabei hat sie die spanische Festlandküste, den größten Teil Mallorcas, ganz Menorca, einen Ausschnitt von Ibiza und einen wirklich abgelegenen vulkanischen Archipel befahren, von dem die meisten Segler nie gehört haben. Unterwegs gab es ein Gewitter, das niemand vorhergesagt hatte, zwei kleine Kinder, die im Lauf der Saison sichtbar gewachsen sind, eine Gruppe von zwanzig Delfinen bei Morgengrauen und eine erste richtige Einhandfahrt für den Skipper.
+Die S/V Tinarasia kam letzten Sommer in der Sant Carles Marina aus dem Wasser, mit einer langen Refit-Liste, und ging in diesem Frühjahr als ein wirklich anderes Boot wieder hinein. Sieben Wochen und 655,6 Seemeilen später liegt sie am Club Nàutic de la Ràpita, etwa anderthalb Seemeilen von dort entfernt, wo die Saison begann. Dabei hat sie die spanische Festlandküste, den größten Teil Mallorcas, ganz Menorca, einen Ausschnitt von Ibiza und einen wirklich abgelegenen vulkanischen Archipel befahren, von dem die meisten Segler nie gehört haben. Unterwegs gab es ein Gewitter, das niemand vorhergesagt hatte, zwei kleine Kinder, die im Lauf der Saison sichtbar gewachsen sind, eine Gruppe von zwanzig Delfinen bei Morgengrauen und eine erste richtige Einhandfahrt für den Skipper.
 
 ## Ein gut genutzter Winter
 
@@ -32,7 +32,7 @@ Die neue Saison begann sofort mit ihrer härtesten Prüfung. Bei der Abfahrt von
 
 ![Luftaufnahme der Tinarasia unter Segeln, mit gesetztem Groß und Vorsegel, beim Anlauf auf eine gebirgige Küste unter teilweise bewölktem Himmel](/img/photos/leg02-port-de-soller-anflug-drone-1.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
-Das Wetter beruhigte sich danach deutlich, und mit ihm veränderte sich der Charakter der Saison. Anna, Jo und Eli kamen in Port de Sóller an Bord, zusammen mit dem Freund Jofijaan, und das Boot fand in einen Rhythmus kurzer Inselsprünge, der zu einer Crew mit einem Dreijährigen und einem Einjährigen passt: die hübsche kleine Bucht von Cala Tuent, getrübt nur durch einen Ausflugskatamaran, der bei jedem Passagierwechsel mit einem überdimensionierten Anker den Meeresboden aufpflügte; die dramatischen Schluchtwände von Cala de Sa Calobra mit ihrem beunruhigenden Kiesgrund, der der Crew eine bange Nacht bescherte, in der sie sich fragte, ob der Anker gegen die aus der Schlucht herabstürzenden Böen halten würde. Jofijaan verließ das Boot eine Woche später wieder in Port de Sóller und flog nach einem kurzen Einsatz an Bord nach Hause.
+Das Wetter beruhigte sich danach deutlich, und mit ihm veränderte sich der Charakter der Saison. Anna, Jo und Eli kamen in Port de Sóller an Bord, zusammen mit dem Freund Jofijaan, und das Boot fand in einen Rhythmus kurzer Inselsprünge, der zu einer Crew mit einem Dreijährigen und einem Einjährigen passt: die hübsche kleine Bucht von Cala Tuent, getrübt nur durch einen Ausflugskatamaran, der bei jedem Passagierwechsel mit einem überdimensionierten Anker den Meeresboden aufpflügte; die dramatischen Schluchtwände von Cala de Sa Calobra mit ihrem beunruhigenden Kiesgrund, der der Crew eine bange Nacht bescherte, in der sie sich fragte, ob der Anker gegen die aus der Schlucht herabstürzenden Böen halten würde. Jofijaan verließ das Boot zwei Tage später wieder in Port de Sóller und flog nach einem kurzen Einsatz an Bord nach Hause.
 
 ![Ein hängender Grill an der Heckreling, Würstchen und Pilze garen über der Glut, Rauch steigt auf, darüber weht eine deutsche Flagge, dahinter eine kiefernbewachsene Bucht mit Kieselstrand](/img/photos/leg03-cala-tuent-bbq.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
@@ -102,7 +102,7 @@ Die Ankunft an den Inseln selbst war kurz beunruhigend: Die Kraterbucht wirkte w
 
 ## Wieder zu Hause
 
-Die letzte Überfahrt folgte fast genau der Überfahrt vom letzten Jahr aus denselben Gewässern: fünfzig Seemeilen offenes Wasser zurück zum spanischen Festland, endend in Sant Carles de la Ràpita, weniger als eine Meile von der Marina entfernt, in der das Boot den Winter verbracht hatte. Die Bedingungen taten ein letztes Mal ihr Bestes: lange und kurze Wellenzüge, Wind, der zwischen reichlich und fast keinem schwankte, und gegen Ende mehrere Stunden Motoren, um die Lücke zu schließen.
+Die letzte Überfahrt folgte fast genau der Überfahrt vom letzten Jahr aus denselben Gewässern: fünfzig Seemeilen offenes Wasser zurück zum spanischen Festland, endend in Sant Carles de la Ràpita, etwa anderthalb Seemeilen von der Marina entfernt, in der das Boot den Winter verbracht hatte. Die Bedingungen taten ein letztes Mal ihr Bestes: lange und kurze Wellenzüge, Wind, der zwischen reichlich und fast keinem schwankte, und gegen Ende mehrere Stunden Motoren, um die Lücke zu schließen.
 
 ![Ein glühend orangefarbener Sonnenuntergang über einer gebirgigen Küste, gesehen aus dem Cockpit des Bootes mit Instrumenten und Reling im Vordergrund](/img/photos/leg31-anflug-festland.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 

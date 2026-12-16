@@ -4,7 +4,7 @@ date: 2026-05-18 08:18:46 +0000
 categories: ["Spring 2026"]
 location: "Ciutadella"
 en_slug: cala-degollador-to-ciutadella
-en_hash: c74e4f99cbc4
+en_hash: 115c5125c8a2
 permalink: /de/2026/05/18/cala-degollador-to-ciutadella/
 ---
 
@@ -19,6 +19,6 @@ permalink: /de/2026/05/18/cala-degollador-to-ciutadella/
 - Seemeilen unter Segeln: 0,0 sm
 - Crew: Tobi, Anna, Jo, Eli, Björn
 
-Von Cala Degollador nach Ciutadella: ein kurzer Hüpfer, 1 Seemeile bei durchschnittlich 1,9 Knoten. Wind 4 kn aus SW, in Böen bis 11 kn. Vorerst nur das Logbuch: Die eigentliche Geschichte der Etappe selbst muss noch ergänzt werden.
+Von Cala Degollador nach Ciutadella: ein kurzer Hüpfer, 1 Seemeile bei durchschnittlich 1,9 Knoten. Wind 4 kn aus SW, in Böen bis 11 kn. Nach einer unruhigen Nacht vor Anker fuhren wir die lange Einfahrt in den Hafen von Ciutadella hinein. Stellenweise war die Einfahrt so eng, dass zwei normal große Boote gerade so aneinander vorbeikommen. Der Gemeindehafen von Ciutadella war sehr gut gepflegt und lag sehr nah an der historischen Altstadt.
 
 ![Aquarellartige Karte der Route von Cala Degollador nach Ciutadella: eine marineblaue Spurlinie, ein goldener Kreis markiert den Start, ein dunkles Quadrat das Ziel](/img/tracks/trip14-cala-degollador-to-ciutadella.png){: width="256" style="display:block; margin-left:auto; margin-right:auto"}
