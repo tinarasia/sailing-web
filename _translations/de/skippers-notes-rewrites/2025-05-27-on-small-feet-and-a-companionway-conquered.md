@@ -17,9 +17,8 @@ mitverfolgt hatte, dachte sich offenbar: Jetzt ich.
 
 Beigebracht hat ihm das keiner, jedenfalls nicht mit Absicht. Ich war
 unter Deck und hab alles gesehen. Kein Zögern, kein Jammern, kein
-Rufen nach Mama. Ein Baby, das den Aufstieg seines Bruders eine Minute
-vorher abgelegt hatte, ordentlich, unter "Machbar", und danach
-handelte. Oben angekommen, fand er Tobi an der Pinne und strahlte, als
+Rufen nach Mama. Nur ein Baby, das seinem Bruder eine Minute vorher
+genau zugesehen hatte. Daraus schloss es: Das geht. Und machte es. Oben angekommen, fand er Tobi an der Pinne und strahlte, als
 hätte er den Atlantik hinter sich. Das hat er in gewisser Weise ja
 auch.
 
