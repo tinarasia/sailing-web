@@ -8,7 +8,7 @@ Permanent crew:
 
 <table class="crew-table">
 <tr><td><a href="/crew/the_skipper">The Skipper</a></td><td> <img src="/img/flags/black.png"></td></tr>
-<tr><td><a href="/crew/tobi">Tobi</a></td><td>
+<tr><td>Tobi</td><td>
  <img src="/img/flags/de.png">
  ( <img src="/img/flags/de/schleswig-holstein-22x14.png"> <img src="/img/flags/de/hamburg-22x14.png"> <img src="/img/flags/de/berlin-22x14.png"> <img src="/img/flags/de/brandenburg-22x14.png"> )
  <img src="/img/flags/dk.png">
@@ -16,19 +16,19 @@ Permanent crew:
  <img src="/img/flags/es.png">
  ( <img src="/img/flags/es/andalucia-22x14.png"> <img src="/img/flags/es/valencia-22x14.png"> <img src="/img/flags/es/balearic-islands-22x14.png"> <img src="/img/flags/es/catalonia-22x14.png"> )
 </td></tr>
-<tr><td><a href="/crew/anna">Anna</a></td><td>
+<tr><td>Anna</td><td>
  <img src="/img/flags/de.png">
  ( <img src="/img/flags/de/berlin-22x14.png"> <img src="/img/flags/de/brandenburg-22x14.png"> )
  <img src="/img/flags/es.png">
  ( <img src="/img/flags/es/andalucia-22x14.png"> <img src="/img/flags/es/valencia-22x14.png"> <img src="/img/flags/es/balearic-islands-22x14.png"> )
 </td></tr>
-<tr><td><a href="/crew/jo">Jo</a></td><td>
+<tr><td>Jo</td><td>
  <img src="/img/flags/de.png">
  ( <img src="/img/flags/de/berlin-22x14.png"> <img src="/img/flags/de/brandenburg-22x14.png"> )
  <img src="/img/flags/es.png">
  ( <img src="/img/flags/es/andalucia-22x14.png"> <img src="/img/flags/es/valencia-22x14.png"> <img src="/img/flags/es/balearic-islands-22x14.png"> )
 </td></tr>
-<tr><td><a href="/crew/eli">Eli</a></td><td>
+<tr><td>Eli</td><td>
  <img src="/img/flags/de.png">
  ( <img src="/img/flags/de/berlin-22x14.png"> )
  <img src="/img/flags/es.png">

@@ -31,7 +31,7 @@
             </li>
             <li>{% capture nav_label %}&#x26F5; {{ t.the_boat }}{% endcapture %}{% assign nav_active = false %}{% if page.url == "/boat/" or page.url == "/de/boot/" %}{% assign nav_active = true %}{% endif %}{% include nav-link.html lang=lang url="/boat/" label=nav_label active=nav_active %}</li>
             <li>{% capture nav_label %}&#x2388; {{ t.the_crew }}{% endcapture %}{% assign nav_active = false %}{% if page.url == "/crew/" or page.url == "/de/crew/" %}{% assign nav_active = true %}{% endif %}{% include nav-link.html lang=lang url="/crew/" label=nav_label active=nav_active %}</li>
-            <li>{% capture nav_label %}&#x1F50D; {{ t.track_us }}{% endcapture %}{% assign nav_active = false %}{% if page.url == "/where/" or page.url == "/de/wo/" %}{% assign nav_active = true %}{% endif %}{% include nav-link.html lang=lang url="/where/" label=nav_label active=nav_active %}</li>
+            <li>{% capture nav_label %}&#x1F50D; {{ t.track_us }}{% endcapture %}{% assign nav_active = false %}{% if page.url == "/where/" or page.url == "/de/wo-wir-sind/" %}{% assign nav_active = true %}{% endif %}{% include nav-link.html lang=lang url="/where/" label=nav_label active=nav_active %}</li>
             <li class="lang-switch" aria-label="Language">
                 {%- if lang == 'en' -%}<span class="is-current" lang="en">EN</span>{%- else -%}<a href="{{ site.baseurl }}{{ alt_url | default: '/' }}" hreflang="en" lang="en">EN</a>{%- endif -%}
                 <span class="lang-switch-sep" aria-hidden="true">|</span>
