@@ -101,7 +101,7 @@ The arrival at the islands themselves was briefly unnerving: the crater bay felt
 
 ## Home again
 
-The final passage retraced, almost exactly, last year's own crossing from the same waters: fifty nautical miles of open water back to the Spanish mainland, ending at Sant Carles de la Ràpita, about a mile and a half from the marina where the boat spent the winter. The conditions obliged with one last mixed bag: long and short wave trains, wind that swung between plenty and almost none, and several hours motoring near the end to close the gap.
+The final passage brought the boat back to the Spanish mainland much as last year's crossing had: fifty nautical miles of open water, ending at Sant Carles de la Ràpita, about a mile and a half from the marina where the boat spent the winter. The conditions obliged with one last mixed bag: long and short wave trains, wind that swung between plenty and almost none, and several hours motoring near the end to close the gap.
 
 ![A glowing orange sunset over a mountainous coastline, seen from the boat's cockpit with instruments and railing in the foreground](/img/photos/leg31-anflug-festland.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 

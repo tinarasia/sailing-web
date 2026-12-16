@@ -4,7 +4,7 @@ date: 2026-06-09 23:00:00 +0000
 categories: ["Spring 2026"]
 location: "Sant Carles de la Ràpita"
 en_slug: spring-2026-a-season-in-review
-en_hash: 7398095a4abf
+en_hash: 3dfd480d3c45
 permalink: /de/2026/06/09/spring-2026-a-season-in-review/
 ---
 
@@ -102,7 +102,7 @@ Die Ankunft an den Inseln selbst war kurz beunruhigend: Die Kraterbucht wirkte w
 
 ## Wieder zu Hause
 
-Die letzte Überfahrt folgte fast genau der Überfahrt vom letzten Jahr aus denselben Gewässern: fünfzig Seemeilen offenes Wasser zurück zum spanischen Festland, endend in Sant Carles de la Ràpita, etwa anderthalb Seemeilen von der Marina entfernt, in der das Boot den Winter verbracht hatte. Die Bedingungen taten ein letztes Mal ihr Bestes: lange und kurze Wellenzüge, Wind, der zwischen reichlich und fast keinem schwankte, und gegen Ende mehrere Stunden Motoren, um die Lücke zu schließen.
+Die letzte Überfahrt brachte das Boot ähnlich wie die vom letzten Jahr zurück zum spanischen Festland: fünfzig Seemeilen offenes Wasser, endend in Sant Carles de la Ràpita, etwa anderthalb Seemeilen von der Marina entfernt, in der das Boot den Winter verbracht hatte. Die Bedingungen taten ein letztes Mal ihr Bestes: lange und kurze Wellenzüge, Wind, der zwischen reichlich und fast keinem schwankte, und gegen Ende mehrere Stunden Motoren, um die Lücke zu schließen.
 
 ![Ein glühend orangefarbener Sonnenuntergang über einer gebirgigen Küste, gesehen aus dem Cockpit des Bootes mit Instrumenten und Reling im Vordergrund](/img/photos/leg31-anflug-festland.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
