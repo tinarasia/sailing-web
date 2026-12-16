@@ -34,6 +34,37 @@
         }
     }
 
+    // The Skipper's Notes: scribbled in the margins of the blogbook, so they get
+    // a handwriting face, a kicker above the title and an accent bar.
+    .post--skipper {
+        border-left: 4px solid $gold;
+
+        .post-title,
+        .post-body {
+            font-family: $notes-font-family;
+        }
+
+        // Justified handwriting opens wide gaps, so keep it ragged-right
+        .post-body {
+            font-size: 1.04em;
+            hyphens: auto;
+
+            p {
+                text-align: left;
+                line-height: 1.75;
+            }
+        }
+    }
+
+    .post-kicker {
+        margin: 0 0 6px;
+        text-align: center;
+        color: $legal-text-color;
+        font-variant: small-caps;
+        letter-spacing: 0.14em;
+        font-size: 0.85em;
+    }
+
     .post-title {
         font-family: $title-font-family;
         display: block;

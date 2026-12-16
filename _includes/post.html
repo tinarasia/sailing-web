@@ -1,5 +1,9 @@
-<article class="post">
+{%- assign is_note = false -%}
+{%- if include.post.categories contains "The Skipper's Notes" -%}{%- assign is_note = true -%}{%- endif -%}
+{%- assign note_lang = include.post.lang | default: 'en' -%}
+<article class="post{% if is_note %} post--skipper{% endif %}">
     <header>
+        {% if is_note %}<p class="post-kicker">{{ site.data.i18n[note_lang].skippers_notes }}</p>{% endif %}
         <a href="{{ include.post.url | prepend: site.baseurl }}">
             <h1 class="post-title">{{ include.post.title }}</h1>
         </a>
