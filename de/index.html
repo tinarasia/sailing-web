@@ -5,11 +5,13 @@ title: "Die Reisen der S/V Tinarasia"
 permalink: /de/
 en_url: /
 ---
-<p class="category-overview-back">Bisher gibt es auf Deutsch nur die Notizen des Skippers. Der Rest der Seite ist vorerst englisch und mit (EN) gekennzeichnet.</p>
-
 {% assign posts = site.posts_de | sort: 'date' | reverse %}
 {% for post in posts limit: 5 %}
   {% include post.html post=post content=post.content %}
 {% endfor %}
 
-<p class="category-overview-back"><a href="{{ site.baseurl }}/de/reisen/notizen-des-skippers/liste/">Alle Notizen &rarr;</a></p>
+<p class="category-overview-back">
+    <a href="{{ site.baseurl }}/de/reisen/fruehjahr-2026/liste/">Frühjahr 2026</a> &middot;
+    <a href="{{ site.baseurl }}/de/reisen/fruehjahr-2025/liste/">Frühjahr 2025</a> &middot;
+    <a href="{{ site.baseurl }}/de/reisen/notizen-des-skippers/liste/">Die Notizen des Skippers</a>
+</p>
