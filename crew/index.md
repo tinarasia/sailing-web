@@ -1,9 +1,8 @@
 ---
 layout: page
+title: "The illustrious Crew of Tinarasia:"
 permalink: /crew/
 ---
-
-## The illustrious Crew of Tinarasia:
 
 Permanent crew:
 
