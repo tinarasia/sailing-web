@@ -1,6 +1,7 @@
 ---
 title: "Über den ersten Rücktritt eines Rudergängers"
 date: 2025-04-23 09:00:00 +0200
+categories: ["Spring 2025", "The Skipper's Notes"]
 location: "Los Escullos"
 en_slug: on-a-helmsmans-first-resignation
 permalink: /de/2025/04/23/on-a-helmsmans-first-resignation/

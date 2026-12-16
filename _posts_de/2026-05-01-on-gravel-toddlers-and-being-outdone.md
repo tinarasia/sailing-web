@@ -1,6 +1,7 @@
 ---
 title: "Über Kies, Kleinkinder und den Moment, im eigenen Job übertrumpft zu werden"
 date: 2026-05-01 21:00:00 +0000
+categories: ["Spring 2026", "The Skipper's Notes"]
 location: "Port de Sóller"
 en_slug: on-gravel-toddlers-and-being-outdone
 permalink: /de/2026/05/01/on-gravel-toddlers-and-being-outdone/

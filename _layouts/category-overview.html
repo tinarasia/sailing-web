@@ -11,7 +11,7 @@ layout: default
 
 <ul class="category-overview-list">
     {% if lang == 'de' %}
-        {% assign posts = site.notes_de | sort: 'date' %}
+        {% assign posts = site.posts_de | where_exp: "p", "p.categories contains page.category_filter" | sort: 'date' %}
     {% else %}
         {% assign posts = site.categories[page.category_filter] | reverse %}
     {% endif %}

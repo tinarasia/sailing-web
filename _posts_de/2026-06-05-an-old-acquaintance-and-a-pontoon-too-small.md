@@ -1,6 +1,7 @@
 ---
 title: "Eine alte Bekanntschaft und ein Ponton, zu klein für Zufälle"
 date: 2026-06-05 21:00:00 +0000
+categories: ["Spring 2026", "The Skipper's Notes"]
 location: "Sant Antoni de Portmany"
 en_slug: an-old-acquaintance-and-a-pontoon-too-small
 permalink: /de/2026/06/05/an-old-acquaintance-and-a-pontoon-too-small/

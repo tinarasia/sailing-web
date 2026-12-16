@@ -1,6 +1,7 @@
 ---
 title: "Über das Invernaje und den, der dableibt"
 date: 2023-10-14 16:00:00 +0200
+categories: ["The Skipper's Notes"]
 location: "Puerto de Almerimar, Spain"
 en_slug: winter-break
 permalink: /de/2023/10/14/winter-break/

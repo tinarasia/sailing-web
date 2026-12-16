@@ -1,6 +1,7 @@
 ---
 title: "Über eine bewegte Geschichte und eine Genehmigung zum Ankern"
 date: 2025-05-21 20:00:00 +0200
+categories: ["Spring 2025", "The Skipper's Notes"]
 location: "Port de Cabrera"
 en_slug: on-checkered-history-and-a-permit-to-anchor
 permalink: /de/2025/05/21/on-checkered-history-and-a-permit-to-anchor/

@@ -10,7 +10,7 @@
   {%- endif -%}
 {%- else -%}
   {%- assign alt_lang = 'de' -%}
-  {%- assign alt_doc = site.notes_de | where: "en_slug", page.slug | first -%}
+  {%- assign alt_doc = site.posts_de | where: "en_slug", page.slug | first -%}
   {%- if page.slug and alt_doc -%}
     {%- assign alt_url = alt_doc.url -%}
   {%- else -%}

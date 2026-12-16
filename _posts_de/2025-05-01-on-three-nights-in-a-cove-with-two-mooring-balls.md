@@ -1,6 +1,7 @@
 ---
 title: "Über drei Nächte in einer Bucht mit zwei Mooringbojen"
 date: 2025-05-01 18:00:00 +0200
+categories: ["Spring 2025", "The Skipper's Notes"]
 location: "Cala Cerrada"
 en_slug: on-three-nights-in-a-cove-with-two-mooring-balls
 permalink: /de/2025/05/01/on-three-nights-in-a-cove-with-two-mooring-balls/

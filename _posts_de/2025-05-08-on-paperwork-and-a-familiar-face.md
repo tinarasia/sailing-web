@@ -1,6 +1,7 @@
 ---
 title: "Über Papierkram und ein bekanntes Gesicht aus den Bergen"
 date: 2025-05-08 17:00:00 +0200
+categories: ["Spring 2025", "The Skipper's Notes"]
 location: "La Vila Joiosa"
 en_slug: on-paperwork-and-a-familiar-face
 permalink: /de/2025/05/08/on-paperwork-and-a-familiar-face/

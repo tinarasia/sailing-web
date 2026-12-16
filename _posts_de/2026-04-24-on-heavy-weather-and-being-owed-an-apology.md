@@ -1,6 +1,7 @@
 ---
 title: "Über schweres Wetter und eine Entschuldigung, die noch aussteht"
 date: 2026-04-24 10:00:00 +0000
+categories: ["Spring 2026", "The Skipper's Notes"]
 location: "Andratx"
 en_slug: on-heavy-weather-and-being-owed-an-apology
 permalink: /de/2026/04/24/on-heavy-weather-and-being-owed-an-apology/

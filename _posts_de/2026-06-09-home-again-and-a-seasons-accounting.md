@@ -1,6 +1,7 @@
 ---
 title: "Wieder zu Hause und die Abrechnung einer Saison"
 date: 2026-06-09 22:00:00 +0000
+categories: ["Spring 2026", "The Skipper's Notes"]
 location: "Sant Carles de la Ràpita"
 en_slug: home-again-and-a-seasons-accounting
 permalink: /de/2026/06/09/home-again-and-a-seasons-accounting/

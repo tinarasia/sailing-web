@@ -39,13 +39,13 @@ sass:
 
 # German content (collection keeps it out of site.posts and the English feed)
 collections:
-  notes_de:
+  posts_de:
     output: true
 
 defaults:
   - scope:
       path: ""
-      type: notes_de
+      type: posts_de
     values:
       layout: post
       lang: de

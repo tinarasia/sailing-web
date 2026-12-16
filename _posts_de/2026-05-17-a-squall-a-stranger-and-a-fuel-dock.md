@@ -1,6 +1,7 @@
 ---
 title: "Eine Bö, ein Fremder und eine Nacht an der Tankstelle"
 date: 2026-05-17 20:00:00 +0000
+categories: ["Spring 2026", "The Skipper's Notes"]
 location: "Cala Ratjada"
 en_slug: a-squall-a-stranger-and-a-fuel-dock
 permalink: /de/2026/05/17/a-squall-a-stranger-and-a-fuel-dock/
