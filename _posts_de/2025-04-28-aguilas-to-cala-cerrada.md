@@ -10,8 +10,8 @@ permalink: /de/2025/04/28/aguilas-to-cala-cerrada/
 
 **Logbuch**
 
-- Abfahrt: Águilas (37,4014; -1,5689), Montag, 28. April 2025 um 07:57 UTC
-- Ankunft: Cala Cerrada (37,5410; -1,1541), Montag, 28. April 2025 um 18:43 UTC
+- Abfahrt: Águilas (37.4014, -1.5689), Montag, 28. April 2025 um 07:57 UTC
+- Ankunft: Cala Cerrada (37.5410, -1.1541), Montag, 28. April 2025 um 18:43 UTC
 - Dauer: 10,8 h
 - Strecke: 39,2 sm
 - Durchschnittsgeschwindigkeit: 3,6 kn

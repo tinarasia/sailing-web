@@ -10,8 +10,8 @@ permalink: /de/2025/05/12/moraira-to-s-espalmador/
 
 **Logbuch**
 
-- Abfahrt: Moraira (38,6855; 0,1383), Sonntag, 11. Mai 2025 um 06:43 UTC
-- Ankunft: S'Espalmador (38,7788; 1,4248), Montag, 12. Mai 2025 um 00:23 UTC
+- Abfahrt: Moraira (38.6855, 0.1383), Sonntag, 11. Mai 2025 um 06:43 UTC
+- Ankunft: S'Espalmador (38.7788, 1.4248), Montag, 12. Mai 2025 um 00:23 UTC
 - Dauer: 17,7 h
 - Strecke: 64,2 sm
 - Durchschnittsgeschwindigkeit: 3,6 kn

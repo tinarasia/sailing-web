@@ -61,7 +61,7 @@ def render_line(line):
     if label in ("Departure", "Arrival"):
         pm = re.fullmatch(r"(.*) \((-?[\d.]+), (-?[\d.]+)\), (.*)", value)
         place, lat, lon, when = pm.groups()
-        value = f"{place} ({de_number(lat)}; {de_number(lon)}), {de_date(when)}"
+        value = f"{place} ({lat}, {lon}), {de_date(when)}"
     elif label == "Crew":
         pass
     else:
@@ -124,8 +124,8 @@ def numbers(text, german):
     text = re.sub(r"^---\n.*?\n---\n", "", text, flags=re.S)
     text = re.sub(r"\(/img/[^)]*\)", "", text)
     text = re.sub(r"\{:[^}]*\}", "", text)
-    if not german:
-        text = de_number(text)
+    # compare with a dot as the decimal sign on both sides
+    text = re.sub(r"(\d),(\d)", r"\1.\2", text) if german else text
     return sorted(NUM.findall(text))
 
 

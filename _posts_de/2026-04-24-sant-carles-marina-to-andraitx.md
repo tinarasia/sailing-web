@@ -10,8 +10,8 @@ permalink: /de/2026/04/24/sant-carles-marina-to-andratx/
 
 **Logbuch**
 
-- Abfahrt: Sant Carles Marina (40,6176; 0,6023), Mittwoch, 22. April 2026 um 11:12 UTC
-- Ankunft: Andratx (39,5435; 2,3851), Freitag, 24. April 2026 um 02:55 UTC
+- Abfahrt: Sant Carles Marina (40.6176, 0.6023), Mittwoch, 22. April 2026 um 11:12 UTC
+- Ankunft: Andratx (39.5435, 2.3851), Freitag, 24. April 2026 um 02:55 UTC
 - Dauer: 39,7 h
 - Strecke: 119,8 sm
 - Durchschnittsgeschwindigkeit: 3,0 kn
