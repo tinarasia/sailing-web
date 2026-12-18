@@ -11,9 +11,12 @@ Seven weeks, and the last of it was the strangest stretch: a crater bay
 out at the Columbretes that turned into a proper witches' cauldron on
 arrival, gusts pouring straight in with no safe way through, so we sat a
 night on a mooring outside the rim like sensible people before going in
-to meet the two or three park rangers who apparently live out there
-full time. I
-have met stranger crews. I have not met many stranger addresses.
+to meet the two or three park rangers who live out there full time, in the
+buildings where the lighthouse keeper and his family used to live. The
+lighthouse has been modernized over and over through the years and now runs
+on solar power, weird black planks and all. I take that personally: the
+keeper's job is gone, and nobody asked me about that either. I have met
+stranger crews. I have not met many stranger addresses.
 
 Now we are back where we started, less than a mile from the yard that
 spent all winter turning this boat into something with considerably

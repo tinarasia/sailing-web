@@ -12,9 +12,13 @@ Kraterbucht draußen bei den Columbretes, die bei der Ankunft zum
 richtigen Hexenkessel wurde, Böen, die direkt hineinpfiffen, ohne
 sicheren Weg hindurch. Also verbrachten wir wie vernünftige Leute eine
 Nacht an einer Mooring außerhalb des Randes, bevor wir reinfuhren, um die
-zwei, drei Parkranger zu treffen, die dort offenbar das ganze Jahr
-wohnen. Ich hab seltsamere Crews erlebt. Seltsamere Adressen nicht
-viele.
+zwei, drei Parkranger zu treffen, die dort das ganze Jahr wohnen, in den
+Gebäuden, in denen früher der Leuchtturmwärter und seine Familie lebten.
+Der Leuchtturm wurde über die Jahre immer wieder modernisiert und läuft
+inzwischen mit Solarenergie, samt seltsamer schwarzer Planken. Das trifft
+mich persönlich: Den Posten des Wärters gibt es nicht mehr, und mich hat
+dazu auch keiner gefragt. Ich hab seltsamere Crews erlebt. Seltsamere
+Adressen nicht viele.
 
 Jetzt sind wir wieder da, wo wir angefangen haben, keine Meile von der
 Werft entfernt, die den ganzen Winter damit verbracht hat, aus diesem
