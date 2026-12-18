@@ -95,6 +95,12 @@ The Columbretes were the season's most unusual destination by a wide margin: a g
 
 The arrival at the islands themselves was briefly unnerving: the crater bay, Port Tofiño, felt like a witches' cauldron, gusty wind blowing straight in with no safe way to enter, so the crew opted for a mooring outside the rim rather than risk the anchorage that first night. The following day, with conditions settled, they moved into the crater bay proper and called the resident park rangers on VHF, because the volcanic crater turns out to be genuinely inhabited, home to two or three rangers and biologists who live in the buildings where the lighthouse keeper and his family once lived, double as the islands' only tour guides, and had a lot to say about the geology, history, and biology of the place. The lighthouse itself has been modernized over and over and now runs on solar power.
 
+![A sailboat at anchor in the crescent-shaped bay, with jagged rock islets at the open side and a tower on the headland to the right, under a blue sky](/img/photos/columbretes-kraterbucht.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
+
+![The corner of a low stone-walled building with black metal ants climbing the wall, a green bronze statue of a seated man in a hat beside the door, fish sculptures on the white wall and green shutters](/img/photos/columbretes-ranger-gebaeude.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
+
+![The white lighthouse and its adjoining house on a grassy headland above dark volcanic cliffs with caves, seen from the water over the boat's rail](/img/photos/columbretes-leuchtturm.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
+
 ![Two people walking along a paved path through scrubby vegetation toward the sea, with small rocky islets visible offshore](/img/photos/columbretes-aufenthalt-vor-leg31.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
 ![Jagged volcanic rock islets rising from the sea at dawn, seen past the boat's bow pulpit](/img/photos/columbretes-morgen-vor-leg31-abfahrt.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}

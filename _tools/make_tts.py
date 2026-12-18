@@ -95,6 +95,8 @@ def clean_body(body):
     paras = [re.sub(r"\s*\n\s*", " ", p.strip()) for p in body.strip().split("\n\n")]
     out = []
     for p in paras:
+        if p.startswith("!["):
+            continue
         p = p.replace("*", "")
         for a, b in REPLACE:
             p = p.replace(a, b)

@@ -4,7 +4,7 @@ date: 2026-06-09 23:00:00 +0000
 categories: ["Spring 2026"]
 location: "Sant Carles de la Ràpita"
 en_slug: spring-2026-a-season-in-review
-en_hash: 9d35e6cee774
+en_hash: da27430754bb
 permalink: /de/2026/06/09/spring-2026-a-season-in-review/
 ---
 
@@ -95,6 +95,12 @@ Die Columbretes waren mit weitem Abstand das ungewöhnlichste Ziel der Saison: e
 ![Eine felsige Insel mit einem Leuchtturm, über das offene Wasser hinweg gesehen, vorbei an der Bugreling und dem Rigg des Bootes](/img/photos/leg29-anflug-columbrete-grande.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
 Die Ankunft an den Inseln selbst war kurz beunruhigend: Die Kraterbucht, der Port Tofiño, wirkte wie ein Hexenkessel, böiger Wind wehte direkt hinein, ohne sicheren Weg hinein, also entschied sich die Crew in der ersten Nacht für eine Mooring außerhalb des Kraterrands, statt den Ankerplatz zu riskieren. Am nächsten Tag, als sich die Bedingungen beruhigt hatten, verholten sie in die eigentliche Kraterbucht und riefen die ansässigen Parkranger per UKW an, denn der Vulkankrater ist tatsächlich bewohnt, Heimat von zwei oder drei Rangern und Biologen, die in den Gebäuden wohnen, in denen früher der Leuchtturmwärter und seine Familie lebten, zugleich die einzigen Reiseführer der Inseln sind und viel über Geologie, Geschichte und Biologie des Ortes zu erzählen hatten. Der Leuchtturm selbst wurde immer wieder modernisiert und läuft inzwischen mit Solarenergie.
+
+![Ein Segelboot vor Anker in der halbmondförmigen Bucht, an der offenen Seite zackige Felsinselchen, rechts auf der Landzunge ein Turm, darüber blauer Himmel](/img/photos/columbretes-kraterbucht.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
+
+![Die Ecke eines niedrigen Gebäudes aus Naturstein, an der schwarze Metallameisen die Wand hochklettern, daneben eine grüne Bronzestatue eines sitzenden Mannes mit Hut, an der weißen Wand Fischskulpturen und grüne Fensterläden](/img/photos/columbretes-ranger-gebaeude.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
+
+![Der weiße Leuchtturm mit angrenzendem Haus auf einer grasbewachsenen Landzunge über dunklen Vulkanklippen mit Höhlen, vom Wasser aus über die Reling des Bootes gesehen](/img/photos/columbretes-leuchtturm.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
 ![Zwei Personen gehen auf einem gepflasterten Weg durch Buschvegetation zum Meer, draußen sind kleine felsige Inselchen zu sehen](/img/photos/columbretes-aufenthalt-vor-leg31.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 

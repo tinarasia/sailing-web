@@ -22,6 +22,10 @@ Departed Illa Grossa for Illa Grossa, a short hop covering 1 nautical mile at 2.
 
 ![Watercolor-style map of the route from Illa Grossa to Illa Grossa: a navy track line with a gold circle marking the start and a dark square marking the end](/img/tracks/trip18-columbrete-grande-to-columbrete-grande.png){: width="256" style="display:block; margin-left:auto; margin-right:auto"}
 
+![A sailboat at anchor in the crescent-shaped bay, with jagged rock islets at the open side and a tower on the headland to the right, under a blue sky](/img/photos/columbretes-kraterbucht.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
+
+![The corner of a low stone-walled building with black metal ants climbing the wall, a green bronze statue of a seated man in a hat beside the door, fish sculptures on the white wall and green shutters](/img/photos/columbretes-ranger-gebaeude.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
+
 
 ![Two people walking along a paved path through scrubby vegetation toward the sea, with small rocky islets visible offshore](/img/photos/columbretes-aufenthalt-vor-leg31.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
