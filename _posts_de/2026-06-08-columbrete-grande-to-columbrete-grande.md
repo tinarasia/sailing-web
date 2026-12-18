@@ -4,7 +4,7 @@ date: 2026-06-08 07:36:44 +0000
 categories: ["Spring 2026"]
 location: "Illa Grossa"
 en_slug: columbrete-grande-to-columbrete-grande
-en_hash: c5d451072a95
+en_hash: 0848660da8f2
 permalink: /de/2026/06/08/columbrete-grande-to-columbrete-grande/
 ---
 
@@ -19,7 +19,7 @@ permalink: /de/2026/06/08/columbrete-grande-to-columbrete-grande/
 - Seemeilen unter Segeln: 0,4 sm
 - Crew: Tobi, Anatol
 
-Abfahrt von Illa Grossa nach Illa Grossa, ein kurzer Hüpfer über 1 Seemeile bei durchschnittlich 2,2 Knoten. Wind 3 kn aus O, in Böen bis 5 kn. Seegang bis 0,5 m. Strom bis 0,9 kn, nach WSW setzend. An diesem Tag stand ein Gewitter über dem Festland, weit außerhalb der Reichweite des Ankerplatzes. Das Wetter hatte sich deutlich beruhigt, also verholten wir in den Port Tofiño, die Kraterbucht selbst, und riefen die Parkranger per UKW an, um eine Führung zu erfragen: faszinierende Geschichten über Geschichte, Geografie und Biologie der Inseln. Der Krater erwies sich schließlich doch als bewohnt: Zwei oder drei Ranger, die auch Biologen sind, leben dort, in den Gebäuden, in denen früher der Leuchtturmwärter und seine Familie lebten, und sind zugleich die örtlichen Führer. Der Leuchtturm wurde über die Jahre immer wieder modernisiert und läuft inzwischen mit Solarenergie.
+Abfahrt von Illa Grossa nach Illa Grossa, ein kurzer Hüpfer über 1 Seemeile bei durchschnittlich 2,2 Knoten. Wind 3 kn aus O, in Böen bis 5 kn. Seegang bis 0,5 m. Strom bis 0,9 kn, nach WSW setzend. An diesem Tag stand ein Gewitter über dem Festland, weit außerhalb der Reichweite des Ankerplatzes. Das Wetter hatte sich deutlich beruhigt, also verholten wir in den Port Tofiño, die Kraterbucht selbst, und riefen die Parkaufsicht per UKW an, um eine Führung zu erfragen: faszinierende Geschichten über Geschichte, Geografie und Biologie der Inseln. Der Krater erwies sich schließlich doch als bewohnt: Zwei oder drei Menschen leben dort, in den Gebäuden, in denen früher der Leuchtturmwärter und seine Familie lebten. Sie sind hauptsächlich Biologinnen und Biologen, arbeiten auch als Parkaufsicht und übernehmen die Führungen auf der Insel. Der Leuchtturm wurde über die Jahre immer wieder modernisiert und läuft inzwischen mit Solarenergie.
 
 ![Aquarellartige Karte der Route von Illa Grossa nach Illa Grossa: eine marineblaue Spurlinie, ein goldener Kreis markiert den Start, ein dunkles Quadrat das Ziel](/img/tracks/trip18-columbrete-grande-to-columbrete-grande.png){: width="256" style="display:block; margin-left:auto; margin-right:auto"}
 

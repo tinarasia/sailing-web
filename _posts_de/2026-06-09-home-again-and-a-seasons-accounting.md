@@ -12,8 +12,9 @@ Kraterbucht Port Tofiño draußen bei den Columbretes, die bei der Ankunft
 zum richtigen Hexenkessel wurde, Böen, die direkt hineinpfiffen, ohne
 sicheren Weg hindurch. Also verbrachten wir wie vernünftige Leute eine
 Nacht an einer Mooring außerhalb des Randes, bevor wir reinfuhren, um die
-zwei, drei Parkranger zu treffen, die dort das ganze Jahr wohnen, in den
-Gebäuden, in denen früher der Leuchtturmwärter und seine Familie lebten.
+zwei, drei Biologinnen und Biologen zu treffen, die dort die Parkaufsicht
+übernehmen und das ganze Jahr wohnen, in den Gebäuden, in denen früher der
+Leuchtturmwärter und seine Familie lebten.
 Der Leuchtturm wurde über die Jahre immer wieder modernisiert und läuft
 inzwischen mit Solarenergie, samt seltsamer schwarzer Planken. Das trifft
 mich persönlich: Den Posten des Wärters gibt es nicht mehr, und mich hat

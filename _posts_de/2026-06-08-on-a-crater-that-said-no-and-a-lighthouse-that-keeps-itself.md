@@ -16,9 +16,10 @@ das muss man ihm lassen, seine Meinung für sich behalten.
 
 Heute früh ließ der Wind nach, und wir sind rein. Der Port Tofiño erwies sich
 als ganz gewöhnliche Bucht, nachdem er beschlossen hatte, uns zu dulden. Die
-Crew rief die Ranger per Funk an und bekam eine Führung, mit einer Menge
-Fakten über Geschichte, Geografie und Biologie der Inseln. Die Ranger sind
-Biologen und wohnen in den Gebäuden, in denen früher der Leuchtturmwärter
+Crew rief die Parkaufsicht per Funk an und bekam eine Führung, mit einer Menge
+Fakten über Geschichte, Geografie und Biologie der Inseln. Die Menschen dort
+sind hauptsächlich Biologinnen und Biologen, die zugleich die Parkaufsicht
+übernehmen, und wohnen in den Gebäuden, in denen früher der Leuchtturmwärter
 und seine Familie lebten. Ich hab zugehört, ungesehen
 wie immer, mit meiner Pfeife, und festgestellt, dass ich vieles schon wusste.
 Den Rest fand ich schön.

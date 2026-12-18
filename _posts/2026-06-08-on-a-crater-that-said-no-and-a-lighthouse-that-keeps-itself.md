@@ -16,10 +16,11 @@ to itself.
 
 This morning the wind relaxed, and we went in. Port Tofiño turned out to be
 a perfectly ordinary bay once it had decided to tolerate us. The crew called
-the rangers on the radio and got a guided tour out of it, with a great many
-facts about the history, geography, and biology of the islands. The rangers
-are biologists, and they live in the buildings where the lighthouse keeper
-and his family used to live. I listened in, unseen as
+the park rangers on the radio and got a guided tour out of it, with a great
+many facts about the history, geography, and biology of the islands. The
+people out here are mainly biologists, who also work as the park rangers, and
+they live in the buildings where the lighthouse keeper and his family used to
+live. I listened in, unseen as
 usual, with my pipe, and found I knew a good deal of it already. The rest I
 enjoyed.
 
