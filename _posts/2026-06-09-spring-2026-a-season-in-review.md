@@ -97,7 +97,7 @@ The arrival at the islands themselves was briefly unnerving: the crater bay, Por
 
 ![A sailboat at anchor in the crescent-shaped bay, with jagged rock islets at the open side and a tower on the headland to the right, under a blue sky](/img/photos/columbretes-kraterbucht.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
-![The corner of a low stone-walled building with black metal ants climbing the wall, a green bronze statue of a seated man in a hat beside the door, fish sculptures on the white wall and green shutters](/img/photos/columbretes-ranger-gebaeude.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
+![The corner of a low stone-walled building with black metal ants climbing the wall, a green bronze statue of a seated lighthouse keeper in a hat beside the door, fish sculptures on the white wall and green shutters](/img/photos/columbretes-ranger-gebaeude.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
 ![The white lighthouse and its adjoining house on a grassy headland above dark volcanic cliffs with caves, seen from the water over the boat's rail](/img/photos/columbretes-leuchtturm.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 

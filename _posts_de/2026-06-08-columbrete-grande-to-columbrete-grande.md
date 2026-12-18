@@ -4,7 +4,7 @@ date: 2026-06-08 07:36:44 +0000
 categories: ["Spring 2026"]
 location: "Illa Grossa"
 en_slug: columbrete-grande-to-columbrete-grande
-en_hash: 4a935f46b5dd
+en_hash: ddd48bc83bab
 permalink: /de/2026/06/08/columbrete-grande-to-columbrete-grande/
 ---
 
@@ -25,7 +25,7 @@ Abfahrt von Illa Grossa nach Illa Grossa, ein kurzer Hüpfer über 1 Seemeile be
 
 ![Ein Segelboot vor Anker in der halbmondförmigen Bucht, an der offenen Seite zackige Felsinselchen, rechts auf der Landzunge ein Turm, darüber blauer Himmel](/img/photos/columbretes-kraterbucht.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
-![Die Ecke eines niedrigen Gebäudes aus Naturstein, an der schwarze Metallameisen die Wand hochklettern, daneben eine grüne Bronzestatue eines sitzenden Mannes mit Hut, an der weißen Wand Fischskulpturen und grüne Fensterläden](/img/photos/columbretes-ranger-gebaeude.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
+![Die Ecke eines niedrigen Gebäudes aus Naturstein, an der schwarze Metallameisen die Wand hochklettern, daneben eine grüne Bronzestatue eines sitzenden Leuchtturmwärters mit Hut, an der weißen Wand Fischskulpturen und grüne Fensterläden](/img/photos/columbretes-ranger-gebaeude.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
 ![Zwei Personen gehen auf einem gepflasterten Weg durch Buschvegetation zum Meer, draußen sind kleine felsige Inselchen zu sehen](/img/photos/columbretes-aufenthalt-vor-leg31.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 

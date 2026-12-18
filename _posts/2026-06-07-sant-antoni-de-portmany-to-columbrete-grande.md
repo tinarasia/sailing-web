@@ -25,3 +25,5 @@ Departed Sant Antoni de Portmany for Illa Grossa, an overnight passage of roughl
 
 
 ![A rocky island with a lighthouse, seen across open water past the boat's bow rail and rigging](/img/photos/leg29-anflug-columbrete-grande.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
+
+![The white lighthouse and its adjoining house on a grassy headland above dark volcanic cliffs with caves, seen from the water over the boat's rail](/img/photos/columbretes-leuchtturm.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}

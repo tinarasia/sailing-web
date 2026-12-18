@@ -4,7 +4,7 @@ date: 2026-06-07 13:21:39 +0000
 categories: ["Spring 2026"]
 location: "Illa Grossa"
 en_slug: sant-antoni-de-portmany-to-columbrete-grande
-en_hash: c29040b55a03
+en_hash: 765e6ea079e7
 permalink: /de/2026/06/07/sant-antoni-de-portmany-to-columbrete-grande/
 ---
 
@@ -25,3 +25,5 @@ Abfahrt aus Sant Antoni de Portmany nach Illa Grossa, eine Nachtfahrt von rund 1
 ![Aquarellartige Karte der Route von Sant Antoni de Portmany nach Illa Grossa: eine marineblaue Spurlinie, ein goldener Kreis markiert den Start, ein dunkles Quadrat das Ziel](/img/tracks/trip17-sant-antoni-de-portmany-to-columbrete-grande.png){: width="256" style="display:block; margin-left:auto; margin-right:auto"}
 
 ![Eine felsige Insel mit einem Leuchtturm, über das offene Wasser hinweg gesehen, vorbei an der Bugreling und dem Rigg des Bootes](/img/photos/leg29-anflug-columbrete-grande.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
+
+![Der weiße Leuchtturm mit angrenzendem Haus auf einer grasbewachsenen Landzunge über dunklen Vulkanklippen mit Höhlen, vom Wasser aus über die Reling des Bootes gesehen](/img/photos/columbretes-leuchtturm.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}

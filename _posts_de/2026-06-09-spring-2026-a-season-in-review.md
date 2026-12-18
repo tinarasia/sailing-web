@@ -4,7 +4,7 @@ date: 2026-06-09 23:00:00 +0000
 categories: ["Spring 2026"]
 location: "Sant Carles de la Ràpita"
 en_slug: spring-2026-a-season-in-review
-en_hash: da27430754bb
+en_hash: 189611edb251
 permalink: /de/2026/06/09/spring-2026-a-season-in-review/
 ---
 
@@ -98,7 +98,7 @@ Die Ankunft an den Inseln selbst war kurz beunruhigend: Die Kraterbucht, der Por
 
 ![Ein Segelboot vor Anker in der halbmondförmigen Bucht, an der offenen Seite zackige Felsinselchen, rechts auf der Landzunge ein Turm, darüber blauer Himmel](/img/photos/columbretes-kraterbucht.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
-![Die Ecke eines niedrigen Gebäudes aus Naturstein, an der schwarze Metallameisen die Wand hochklettern, daneben eine grüne Bronzestatue eines sitzenden Mannes mit Hut, an der weißen Wand Fischskulpturen und grüne Fensterläden](/img/photos/columbretes-ranger-gebaeude.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
+![Die Ecke eines niedrigen Gebäudes aus Naturstein, an der schwarze Metallameisen die Wand hochklettern, daneben eine grüne Bronzestatue eines sitzenden Leuchtturmwärters mit Hut, an der weißen Wand Fischskulpturen und grüne Fensterläden](/img/photos/columbretes-ranger-gebaeude.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
 ![Der weiße Leuchtturm mit angrenzendem Haus auf einer grasbewachsenen Landzunge über dunklen Vulkanklippen mit Höhlen, vom Wasser aus über die Reling des Bootes gesehen](/img/photos/columbretes-leuchtturm.jpg){: width="480" style="display:block; margin-left:auto; margin-right:auto"}
 
