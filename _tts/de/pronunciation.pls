@@ -65,4 +65,8 @@
     <grapheme>Melusina One</grapheme>
     <alias>Melusina Wan</alias>
   </lexeme>
+  <lexeme>
+    <grapheme>Tofiño</grapheme>
+    <alias>Tofinjo</alias>
+  </lexeme>
 </lexicon>

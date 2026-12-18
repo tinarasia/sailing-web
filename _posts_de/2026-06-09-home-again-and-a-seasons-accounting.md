@@ -7,9 +7,9 @@ en_slug: home-again-and-a-seasons-accounting
 permalink: /de/2026/06/09/home-again-and-a-seasons-accounting/
 ---
 
-Sieben Wochen, und das Ende war die seltsamste Strecke: eine
-Kraterbucht draußen bei den Columbretes, die bei der Ankunft zum
-richtigen Hexenkessel wurde, Böen, die direkt hineinpfiffen, ohne
+Sieben Wochen, und das Ende war die seltsamste Strecke: die
+Kraterbucht Port Tofiño draußen bei den Columbretes, die bei der Ankunft
+zum richtigen Hexenkessel wurde, Böen, die direkt hineinpfiffen, ohne
 sicheren Weg hindurch. Also verbrachten wir wie vernünftige Leute eine
 Nacht an einer Mooring außerhalb des Randes, bevor wir reinfuhren, um die
 zwei, drei Parkranger zu treffen, die dort das ganze Jahr wohnen, in den

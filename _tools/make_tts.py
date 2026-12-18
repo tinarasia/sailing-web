@@ -77,6 +77,7 @@ ALIASES = [
     ("Revisor", "Rewisor"),
     ("invernaje", "Inwernache"),
     ("Melusina One", "Melusina Wan"),
+    ("Tofiño", "Tofinjo"),
 ]
 
 
