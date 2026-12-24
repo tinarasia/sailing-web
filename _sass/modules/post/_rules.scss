@@ -95,8 +95,7 @@
         font-variant: small-caps;
         letter-spacing: 0.06em;
 
-        // Fix typekit line-height with excess top padding
-        padding: 23px 0 13px;
+        padding: 18px 0 13px;
     }
 
     .post-date-top {
@@ -121,14 +120,12 @@
         padding: 0 0 6px;
     }
 
-    @include typekit-fallback {
-        .post-date {
-            // Reset a reasonable top padding in absence of abnormally tall typekit font line-height
-            padding-top: 18px;
-        }
-    }
-
     .post-body {
+        ul,
+        ol {
+            line-height: $post-line-height;
+        }
+
         p {
             text-align: justify;
             line-height: $post-line-height;
@@ -218,11 +215,11 @@
         margin-top: 25px;
         color: $caption-text-color;
         font-family: $caption-font-family;
-        line-height: $post-image-caption-line-height;
+        line-height: 1.8;
         padding: 0 20px;
 
         // Re-set the font size as parent is set to zero
-        font-size: $base-font-size;
+        font-size: 15px;
 
         // Override properties meant for article content paragraphs
         margin-bottom: 0 !important;
@@ -232,21 +229,8 @@
             display: block;
             content: "";
             width: 185px;
-            margin: 23px auto 30px;
+            margin: 25px auto 30px;
             border-bottom: 3px double $border-color;
-        }
-    }
-
-    @include typekit-fallback {
-        .post-image-caption {
-            // Our fallback font is much larger, so we need to reduce the font-size and increase the line-height
-            font-size: 15px;
-            line-height: 1.8 !important;
-
-            &::after {
-                // Reset a reasonable top margin in absence of the abnormally tall typekit font line-height
-                margin-top: 25px;
-            }
         }
     }
 
