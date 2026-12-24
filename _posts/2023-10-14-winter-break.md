@@ -4,6 +4,7 @@ title: "on invernaje, and being left holding the boat"
 date: 2023-10-14 16:00:00 +0200
 categories: ["The Skipper's Notes"]
 location: "Puerto de Almerimar, Spain"
+permalink: /2023/10/14/winter-break/
 ---
 
 The Spaniards have a good word for it: *invernaje*. Everything made

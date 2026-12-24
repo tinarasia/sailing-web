@@ -5,7 +5,14 @@
 
   {% assign lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[lang] %}
   <title>{% if page.title %}{{ page.title }}{% else %}{{ t.site_title }}{% endif %}</title>
-  <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ t.site_description }}{% endif %}">
+  {%- comment -%} Logbook posts start with a data list, so describe them by the narrative after it. {%- endcomment -%}
+  {%- assign desc = page.excerpt -%}
+  {%- if page.content contains '<strong>Logbook</strong>' or page.content contains '<strong>Logbuch</strong>' -%}
+    {%- assign desc = page.content | split: '</ul>' | shift | join: ' ' | split: '</p>' | first -%}
+  {%- endif -%}
+  {%- assign desc = desc | strip_html | normalize_whitespace | strip -%}
+  {%- if desc == '' -%}{%- assign desc = t.site_description -%}{%- endif %}
+  <meta name="description" content="{{ desc | truncate: 160 | escape_once }}">
   <link rel="icon" href="{{ "/favicon.ico" | prepend: site.baseurl }}" sizes="any">
   <link rel="stylesheet" href="{{ "/css/fonts.css" | prepend: site.baseurl }}">
   <link rel="stylesheet" href="{{ "/css/screen.css" | prepend: site.baseurl }}">
