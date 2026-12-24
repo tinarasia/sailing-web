@@ -101,13 +101,18 @@ def split_post(text):
     return fm, body
 
 
-def make_post(en_name, narrative, alts, title=None):
+def make_post(en_name, narrative, alts, title=None, overwrite=False):
     """Write _posts_de/<en_name> from the English post.
 
     narrative: German text replacing the English narrative paragraph(s).
     alts: German alt texts for the images, in order of appearance.
     title: German title (defaults to the English one, which is mostly place names).
+    overwrite: replace an existing German post. Off by default, so that hand
+        edits are not lost.
     """
+    de_path = os.path.join(DE_DIR, en_name)
+    if os.path.exists(de_path) and not overwrite:
+        raise FileExistsError(f"{de_path} exists; pass overwrite=True to replace it")
     en = open(os.path.join(EN_DIR, en_name)).read()
     fm, body = split_post(en)
     get = lambda k: re.search(rf"^{k}: (.*)$", fm, re.M).group(1)
@@ -145,7 +150,7 @@ def make_post(en_name, narrative, alts, title=None):
            "**Logbuch**", "", "\n".join(logbook), "", narrative.strip(), ""]
     for img in new_images:
         out += [img, ""]
-    with open(os.path.join(DE_DIR, en_name), "w") as f:
+    with open(de_path, "w") as f:
         f.write("\n".join(out).rstrip("\n") + "\n")
 
 
@@ -177,6 +182,7 @@ def check(names):
             print(f"{name}: contains an em dash")
         m = re.search(r"^en_hash: (\w+)$", de, re.M)
         if m and m.group(1) != hashlib.sha256(en.encode()).hexdigest()[:12]:
+            bad += 1
             print(f"{name}: English source changed since translation")
     return bad
 
