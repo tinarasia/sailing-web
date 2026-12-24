@@ -19,6 +19,7 @@ Variants: "breaks" uses <break> pauses (Multilingual v2, Flash, Turbo);
 The default follows the model.
 """
 import argparse
+import http.client
 import json
 import mimetypes
 import os
@@ -71,6 +72,11 @@ def request(url, api_key, *, data=None, headers=None, retries=4):
                 time.sleep(2 ** (attempt + 1))
                 continue
             die(f"could not reach the API: {e.reason}")
+        except (OSError, http.client.HTTPException) as e:
+            # The request went out but the reply broke off. Sending it again
+            # could be billed twice, so stop and let the user decide.
+            die(f"connection lost while waiting for the reply ({e!r}); "
+                "check your ElevenLabs history before running again")
 
 
 def upload_dictionary(api, api_key, path, name):
@@ -152,7 +158,6 @@ def main():
     elif args.dictionary_id and args.dictionary_version:
         locators = [{"pronunciation_dictionary_id": args.dictionary_id, "version_id": args.dictionary_version}]
 
-    log = []
     for n in names:
         path = os.path.join(args.out, n + ".mp3")
         if os.path.exists(path) and not args.force:
@@ -163,15 +168,20 @@ def main():
         url = f"{args.api_base}/v1/text-to-speech/{args.voice_id}?output_format={args.output_format}"
         audio, headers = request(url, api_key, data=json.dumps(payload).encode(),
                                  headers={"Content-Type": "application/json", "Accept": "audio/mpeg"})
-        with open(path, "wb") as f:
+        # Write beside the target first, so a cut-off write is never taken
+        # for a finished MP3 and skipped next time.
+        with open(path + ".part", "wb") as f:
             f.write(audio)
+        os.replace(path + ".part", path)
         used = headers.get("character-cost", "")
-        log.append({"note": n, "chars": len(texts[n]), "bytes": len(audio), "character_cost": used})
+        # One line per note, written at once, so spent credits stay on record
+        # even if a later note fails.
+        entry = {"note": n, "chars": len(texts[n]), "bytes": len(audio), "character_cost": used}
+        with open(os.path.join(args.out, "manifest.json"), "a", encoding="utf-8") as f:
+            f.write(json.dumps({"model": args.model, "variant": variant, "voice_id": args.voice_id,
+                                "settings": settings, "notes": [entry]}, ensure_ascii=False) + "\n")
         print(f"  wrote {os.path.relpath(path, ROOT)} ({len(audio) // 1024} KB)")
 
-    with open(os.path.join(args.out, "manifest.json"), "a", encoding="utf-8") as f:
-        f.write(json.dumps({"model": args.model, "variant": variant, "voice_id": args.voice_id,
-                            "settings": settings, "notes": log}, ensure_ascii=False) + "\n")
     print("done.")
 
 
